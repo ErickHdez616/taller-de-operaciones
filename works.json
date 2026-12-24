@@ -162,6 +162,29 @@
     "?lang=en"
   ],
   [
+    "relevo-de-alertas",
+    "transfer",
+    "operations software data",
+    "JavaScript · Python",
+    [
+      "Relevo de alertas",
+      "Alert handoff"
+    ],
+    [
+      "¿Cerrarías la alerta si la impresora ya se recuperó?",
+      "Would you close the alert if the printer recovered?"
+    ],
+    [
+      "Comparé 15,360 escenarios simulados. Guiarse por el último mensaje recibido habría cerrado 3,072 casos aún abiertos. Reconstruí el orden de las lecturas antes de pasar el caso al turno siguiente.",
+      "I tested 15,360 scenarios. Acting on the last message received would have closed 3,072 open tickets. I reconstructed reading order before handing over the case."
+    ],
+    [
+      "A las 19:10 propón el relevo de A1 y avanza dos minutos.",
+      "At 19:10 request a handoff for A1 and advance two minutes."
+    ],
+    "?lang=en"
+  ],
+  [
     "rutas-con-horario",
     "route",
     "data operations",
