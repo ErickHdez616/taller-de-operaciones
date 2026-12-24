@@ -61,7 +61,7 @@ test('Filters match whole terms',()=>{
 })
 test('The index contains no duplicate project or empty title',()=>{
   assert.equal(new Set(indexKeys).size,indexKeys.length)
-  assert.ok(data.length>=15)
+  assert.ok(data.length>=16)
   for(const [key,symbol,tags,tech,...names] of data){
     assert.match(key,/^[a-z]+(-[a-z]+)*$/)
     assert.ok(symbol&&tags&&tech)
@@ -88,8 +88,8 @@ for (const en of [false,true]){
     for(const [,id] of source.matchAll(/aria-labelledby="([^"]+)"/g))assert.ok(ids.includes(id))
   })
   test('Every project has a playable path and a source link, '+language,()=>{
-    for(const [key,,,,,,,,english] of data){
-      const demo='https://erickhdez616.github.io/'+key+'/'+(en&&english!=='english'?english:'')
+    for(const [key,,,,,,,,english,spanish=''] of data){
+      const demo='https://erickhdez616.github.io/'+key+'/'+(en&&english!=='english'?english:spanish)
       assert.ok(source.includes('href="'+demo+'"'),demo)
       assert.ok(source.includes('href="https://github.com/ErickHdez616/'+key+'"'))
     }
@@ -134,4 +134,11 @@ test('The bilingual index labels aggregate and synthetic data separately',()=>{
   assert.match(page(false),/estadísticas públicas/)
   assert.match(page(true),/official public statistics/)
   for(const en of [true,false])assert.ok(page(en).includes('fisica-en-ruta/turn/'))
+})
+
+test('Two-locale notebook and reporting routes',()=>{
+  for(const en of [false,true]){
+    assert.ok(page(en).includes('buzon-de-prueba/blob/main/lesson.ipynb'))
+    assert.ok(page(en).includes('guia-de-tallas/medicion/'))
+  }
 })

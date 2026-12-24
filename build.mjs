@@ -19,9 +19,9 @@ export function page(en=false){
   const description=t(
     'Explora mis proyectos de software, datos e inteligencia artificial. Prueba dos decisiones de negocio con datos ficticios y consulta cómo medí cada resultado.',
     'Explore my software, data and AI projects. Try two business decisions with fictional data, then follow each result to the tests and source code.')
-  const index=data.map(([key,symbol,tags,tech,label,question,result,task,english],j)=>{
+  const index=data.map(([key,symbol,tags,tech,label,question,result,task,english,spanish=''],j)=>{
     const lang=english==='english'?'EN':en&&!english?'ES':''
-    const suffix=en&&english!=='english'?english:''
+    const suffix=en&&english!=='english'?english:spanish
     const visit=base+key+'/'+suffix
     const call=t('Abrir demo','Try demo')+(lang?' · '+lang:'')
     const number=String(j+1).padStart(2,'0')
@@ -37,7 +37,7 @@ export function page(en=false){
         <p class="tip">${task[i]}</p>
         <div class="actions">
           <a class="bright" href="${visit}" aria-label="${call} · ${label[i]}">${call} ${icon('arrow')}</a>
-          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}
+          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}
           <button type="button" class="copy" data-copy="${key}" aria-label="${t('Copiar enlace de','Copy link for')} ${label[i]}" hidden>${icon('copy')}</button>
         </div>
       </div>

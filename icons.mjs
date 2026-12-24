@@ -1,4 +1,5 @@
 const strokes={
+ envelope:'M2 5h20v14H2zM2 6l10 8 10-8M2 19l7-7M22 19l-7-7',
  arrow:'M5 19L19 5M5.5 5H19v13.5',
  down:'M12 3v18M4 13l8 8 8-8',
  right:'M3 12h18M13 4l8 8-8 8',
