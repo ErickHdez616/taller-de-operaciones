@@ -157,7 +157,9 @@ details[open] .expand{transform:rotate(45deg);background:#202023}
 .capt{font-size:.78rem;letter-spacing:.045em}
 .detail p{margin-top:.78em;line-height:1.58;color:#ececef;letter-spacing:-.01em}
 .detail .tip{color:#b6b6ba}
-.detail .actions{padding-top:.8rem}
+.detail .actions{position:relative;padding-top:.8rem;padding-right:54px;column-gap:clamp(16px,1.5vw,24px);row-gap:3px}
+.detail .actions button.copy{position:absolute;top:.8rem;right:0}
+.detail .actions:has(.copy[hidden]){padding-right:0}
 .actions button.copy{width:40px;height:40px;border-radius:50%;margin-left:auto;border:1px solid #ffffff23}
 #copied{position:fixed;z-index:40;bottom:24px;left:50%;transform:translateX(-50%);border-radius:35px;padding:.7rem 1.25rem;font-weight:500;background:#f7f7f8;color:#090909;box-shadow:0 6px 34px #0008}
 #copied:empty{display:none}

@@ -13,6 +13,14 @@ Organicé mis proyectos de software, datos e IA aplicada alrededor de preguntas 
 
 Ambos ejemplos son ficticios. No hay compras, ventas ni ahorros reales atribuidos a ellos. El retrato es el de mi perfil público. El sitio no usa analítica de terceros, fuentes remotas ni llamadas a modelos. El alojamiento web recibe las solicitudes normales de los archivos y cada destino externo aplica sus propias políticas.
 
+## Tres recorridos breves
+
+Los enlaces del índice conservan el idioma elegido en estos ejercicios.
+
+- [Hoja práctica](https://erickhdez616.github.io/anaquel-claro/handout/). Un cambio de flete puede quitar la ventaja de comprar un paquete. Compara cinco tarjetas y resuelve la sexta sin ayuda.
+- [Caja 2D](https://erickhdez616.github.io/catalogo-por-lotes/doble/). Dos lecturas, a 40 ms de distancia, pueden representar una o dos prendas. Retira el identificador de pase y comprueba por qué pediría un recuento.
+- [Diez sesiones](https://erickhdez616.github.io/lista-al-cierre/modulo/). Dos participantes asistieron a siete sesiones. Solo uno acreditó la reposición de una clase. Compara las pruebas y cambia el día de corte.
+
 ## Arquitectura
 
 - [Generador estático](build.mjs). Produce HTML en español e inglés a partir de [las fichas](works.json). El contenido y los enlaces de las fichas siguen disponibles sin scripts.

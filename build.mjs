@@ -19,6 +19,17 @@ export function page(en=false){
   const description=t(
     'Explora mis proyectos de software, datos e inteligencia artificial. Prueba dos decisiones de negocio con datos ficticios y consulta cómo medí cada resultado.',
     'Explore my software, data and AI projects. Try two business decisions with fictional data, then follow each result to the tests and source code.')
+  const exercises={
+    'anaquel-claro':['handout','Hoja práctica','Worksheet'],
+    'catalogo-por-lotes':['doble','Caja 2D','2D checkout'],
+    'lista-al-cierre':['modulo','Diez sesiones','Ten sessions']
+  }
+  function explore(key){
+    if(!Object.hasOwn(exercises,key))return ''
+    const [folder,es,eng]=exercises[key]
+    const link=base+key+'/'+folder+'/'+(en?'?lang=en':'')
+    return `\n          <a href="${link}">${t(es,eng)} ${icon('arrow')}</a>`
+  }
   const index=data.map(([key,symbol,tags,tech,label,question,result,task,english,spanish=''],j)=>{
     const lang=english==='english'?'EN':en&&!english?'ES':''
     const suffix=en&&english!=='english'?english:spanish
@@ -37,7 +48,7 @@ export function page(en=false){
         <p class="tip">${task[i]}</p>
         <div class="actions">
           <a class="bright" href="${visit}" aria-label="${call} · ${label[i]}">${call} ${icon('arrow')}</a>
-          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}${key==='lista-al-cierre'?`\n          <a href="${base}${key}/${i?'?lang=en':''}#workshop">${t('Taller de 90 min','90-minute workshop')} ${icon('arrow')}</a>`:''}${key==='la-caja-de-fruta'?`\n          <a href="${base}${key}/qa/" lang="en">QA lab ${icon('arrow')}</a>`:''}
+          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}${key==='lista-al-cierre'?`\n          <a href="${base}${key}/${i?'?lang=en':''}#workshop">${t('Taller de 90 min','90-minute workshop')} ${icon('arrow')}</a>`:''}${key==='la-caja-de-fruta'?`\n          <a href="${base}${key}/qa/" lang="en">QA lab ${icon('arrow')}</a>`:''}${explore(key)}
           <button type="button" class="copy" data-copy="${key}" aria-label="${t('Copiar enlace de','Copy link for')} ${label[i]}" hidden>${icon('copy')}</button>
         </div>
       </div>

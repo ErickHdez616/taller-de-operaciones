@@ -160,3 +160,42 @@ test('Practice and localisation use direct links in the index',()=>{
     assert.ok(s.includes('la-caja-de-fruta/'+(en?'?lang=en':'')+'"'))
   }
 })
+test('Bilingual exercise links stay inside the right case and keep the language',()=>{
+  for(const en of [false,true]){
+    const body=page(en)
+    for(const [key,folder,es,eng] of [
+      ['anaquel-claro','handout','Hoja práctica','Worksheet'],
+      ['catalogo-por-lotes','doble','Caja 2D','2D checkout'],
+      ['lista-al-cierre','modulo','Diez sesiones','Ten sessions']
+    ]){
+      const item=body.split('id="'+key+'">')[1].split('</details>')[0]
+      const href='https://erickhdez616.github.io/'+key+'/'+folder+'/'+(en?'?lang=en':'')
+      assert.ok(item.includes('href="'+href+'">'+(en?eng:es)+' '))
+      assert.equal(body.split('href="'+href+'"').length,2)
+    }
+  }
+})
+
+test('Every project has distinct names, links, a prompt and a link copy target',()=>{
+  for (const en of [false,true]){
+    const body=page(en)
+    const cards=Array.from(body.matchAll(/<details\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/details>/g))
+    assert.equal(cards.length,data.length)
+    for(const [i,[_,id,content]] of cards.entries()){
+      const label=data[i][4][Number(en)]
+      assert.equal(id,data[i][0])
+      assert.ok(content.includes('>'+label+'</span>'))
+      assert.ok(content.includes(data[i][7][Number(en)]))
+      assert.ok(content.includes('data-copy="'+id+'"'))
+      const hrefs=Array.from(content.matchAll(/href="([^"]+)"/g),m=>m[1])
+      assert.equal(new Set(hrefs).size,hrefs.length)
+      assert.ok(hrefs.length>=2)
+      for(const href of hrefs){
+        const u=new URL(href)
+        assert.equal(u.protocol,'https:')
+        assert.ok(['erickhdez616.github.io','github.com'].includes(u.hostname))
+        assert.ok(u.pathname.split('/').includes(id))
+      }
+    }
+  }
+})
