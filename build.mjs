@@ -37,7 +37,7 @@ export function page(en=false){
         <p class="tip">${task[i]}</p>
         <div class="actions">
           <a class="bright" href="${visit}" aria-label="${call} · ${label[i]}">${call} ${icon('arrow')}</a>
-          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>
+          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}
           <button type="button" class="copy" data-copy="${key}" aria-label="${t('Copiar enlace de','Copy link for')} ${label[i]}" hidden>${icon('copy')}</button>
         </div>
       </div>
@@ -163,7 +163,7 @@ export function page(en=false){
     <div class="section-title">
       <div><div class="eyebrow">02 <span></span> ${t('Índice de trabajo','Work index')}</div>
       <h2 id="index-title">${archive}<sup>${data.length}</sup></h2></div>
-      <p>${t('Abre cada proyecto para ver qué medí, repetir una prueba o leer el código. Las cifras corresponden a ejercicios con datos sintéticos.','Open a project to see what I measured, repeat a test or inspect the code. All figures here come from exercises with synthetic data.')}</p>
+      <p>${t('Abre cada proyecto para ver qué medí, repetir una prueba o leer el código. Usé datos sintéticos y, para el estudio de ventas por canal, estadísticas públicas.','Open a project to see what I measured, repeat a test or inspect the code. I used synthetic data and, for the orders study, official public statistics.')}</p>
     </div>
     <div class="toolbar" hidden>
       <div class="filters" role="group" aria-label="${t('Filtrar por tema','Filter by topic')}">${group}</div>

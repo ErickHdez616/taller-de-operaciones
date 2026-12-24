@@ -61,7 +61,7 @@ test('Filters match whole terms',()=>{
 })
 test('The index contains no duplicate project or empty title',()=>{
   assert.equal(new Set(indexKeys).size,indexKeys.length)
-  assert.ok(data.length>=14)
+  assert.ok(data.length>=15)
   for(const [key,symbol,tags,tech,...names] of data){
     assert.match(key,/^[a-z]+(-[a-z]+)*$/)
     assert.ok(symbol&&tags&&tech)
@@ -128,4 +128,10 @@ test('Static shape is reproducible',()=>{
 })
 test('Reject unsupported models and excess precision',()=>{
   for(const args of [[1,0],[1,4096],[4,162],[3,90.5]])assert.throws(()=>buildFins(...args))
+})
+
+test('The bilingual index labels aggregate and synthetic data separately',()=>{
+  assert.match(page(false),/estadísticas públicas/)
+  assert.match(page(true),/official public statistics/)
+  for(const en of [true,false])assert.ok(page(en).includes('fisica-en-ruta/turn/'))
 })

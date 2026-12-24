@@ -46,6 +46,29 @@
     "?lang=en"
   ],
   [
+    "ventas-por-canal",
+    "circle",
+    "data sales",
+    "Python · SQL · SVG",
+    [
+      "Ventas por canal",
+      "Orders by channel"
+    ],
+    [
+      "¿Qué cambia cuando los pedidos llegan fuera de la tienda web?",
+      "What changes when businesses take orders beyond the web?"
+    ],
+    [
+      "Contrasté 840 tasas públicas en 27 países y su agregado. En 2024 la brecha europea entre empresas grandes y pequeñas pasó de 14.78 a 27.10 puntos al incluir pedidos por intercambio electrónico de datos.",
+      "I checked 840 public rates covering 27 countries and their aggregate. For 2024 orders, including electronic data interchange increased the EU gap between large and small firms from 14.78 to 27.10 percentage points."
+    ],
+    [
+      "Elige Lituania y revisa la diferencia pendiente de 0.04 puntos.",
+      "Select Lithuania and examine an unresolved 0.04-point difference."
+    ],
+    "?lang=en"
+  ],
+  [
     "catalogo-por-lotes",
     "layers",
     "software sales ai",
@@ -302,7 +325,7 @@
     "fisica-en-ruta",
     "wave",
     "teaching data",
-    "Python · SVG · CSV",
+    "Python · p5.js · SVG",
     [
       "Física en ruta",
       "Motion lab"
@@ -312,8 +335,8 @@
       "A forecast fails when the cart turns back."
     ],
     [
-      "Diseñé una práctica de posición, otra de predicción y una de programación. En un recorrido de 51 mediciones el carrito recorre 140 metros y termina 40 metros antes del origen.",
-      "I built lessons on motion, prediction and code. Across 51 samples in one exercise, the cart travels 140 metres and ends 40 metres behind its starting point."
+      "Diseñé actividades de física y programación. Una compara las predicciones de un modelo con el regreso del carrito. Otra verifica en p5.js dónde termina el giro de una lámpara en 11,934 configuraciones.",
+      "I made activities about motion and programming. One compares a model’s predictions to a returning cart. Another checks the position of a lamp in 11,934 configurations against a real p5.js canvas."
     ],
     [
       "Quita la pausa y compara la rapidez media.",
