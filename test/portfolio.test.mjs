@@ -151,3 +151,12 @@ test('A teaching and data example links to the correct local language',()=>{
     assert.ok(s.includes('href="https://github.com/ErickHdez616/otra-pregunta"'))
   }
 })
+
+test('Practice and localisation use direct links in the index',()=>{
+  for(const en of [false,true]){
+    const s=page(en)
+    assert.ok(s.includes('lista-al-cierre/'+(en?'?lang=en':'')+'#workshop'))
+    assert.ok(s.includes('la-caja-de-fruta/qa/'))
+    assert.ok(s.includes('la-caja-de-fruta/'+(en?'?lang=en':'')+'"'))
+  }
+})

@@ -139,6 +139,29 @@
     ""
   ],
   [
+    "lista-al-cierre",
+    "clock",
+    "operations data teaching",
+    "JavaScript · SQL · Python",
+    [
+      "Lista al cierre",
+      "The closing roster"
+    ],
+    [
+      "Dos conexiones suman 83 minutos. ¿Cuántos cuentan?",
+      "Two calls add up to 83 minutes. How many count?"
+    ],
+    [
+      "Construí un taller con doce lugares ficticios. El tiempo en común deja 68 minutos únicos en el primer caso. Al actualizar los datos, tres lugares entran a revisión final y uno sale.",
+      "I built a workshop with twelve fictional seats. The first two calls cover just 68 distinct minutes. A later import adds three seats to the review queue and removes one."
+    ],
+    [
+      "Pasa del minuto 95 al 120 y revisa B06.",
+      "Switch from minute 95 to 120 and check B06."
+    ],
+    "?lang=en"
+  ],
+  [
     "rutas-con-horario",
     "route",
     "data operations",
@@ -252,6 +275,29 @@
       "Compare receiving 19 packages with receiving 20."
     ],
     ""
+  ],
+  [
+    "la-caja-de-fruta",
+    "pear",
+    "teaching software",
+    "SVG · JavaScript · Español",
+    [
+      "La caja de fruta",
+      "The fruit box"
+    ],
+    [
+      "¿Qué pidió después de corregirse?",
+      "What did the buyer ask for after changing the order?"
+    ],
+    [
+      "Diseñé seis diálogos para practicar español en un puesto de fruta. Probé las 64 combinaciones de caja en cada diálogo y documenté cuatro errores intencionales de localización.",
+      "I wrote six dialogues to practise Spanish at a fruit stand. I checked all 64 possible boxes in each dialogue and documented four deliberately introduced localisation bugs."
+    ],
+    [
+      "En el cuarto pedido, decide si dos y tres se suman.",
+      "In the fourth order, decide whether to add two and three."
+    ],
+    "?lang=en"
   ],
   [
     "avisos-con-permiso",

@@ -37,7 +37,7 @@ export function page(en=false){
         <p class="tip">${task[i]}</p>
         <div class="actions">
           <a class="bright" href="${visit}" aria-label="${call} · ${label[i]}">${call} ${icon('arrow')}</a>
-          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}
+          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}${key==='lista-al-cierre'?`\n          <a href="${base}${key}/${i?'?lang=en':''}#workshop">${t('Taller de 90 min','90-minute workshop')} ${icon('arrow')}</a>`:''}${key==='la-caja-de-fruta'?`\n          <a href="${base}${key}/qa/" lang="en">QA lab ${icon('arrow')}</a>`:''}
           <button type="button" class="copy" data-copy="${key}" aria-label="${t('Copiar enlace de','Copy link for')} ${label[i]}" hidden>${icon('copy')}</button>
         </div>
       </div>
