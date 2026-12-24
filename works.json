@@ -1,0 +1,324 @@
+[
+  [
+    "anaquel-claro",
+    "boxes",
+    "operations ai teaching",
+    "Node.js · CSV",
+    [
+      "Anaquel claro",
+      "Stockroom"
+    ],
+    [
+      "¿Conviene el paquete más barato por pieza?",
+      "Should you buy at the lowest unit price?"
+    ],
+    [
+      "Comparé 2,496 ofertas para 1,248 artículos. Con $18,000 MXN, el ejercicio propone 88 compras y aparta 419 por presupuesto. Los datos dudosos pasan a revisión.",
+      "I compared 2,496 quotes across 1,248 items. An MXN 18,000 cap leaves room for 88 proposed lines and defers 419. Uncertain terms go to review."
+    ],
+    [
+      "Cambia el presupuesto y sigue la tarjeta A001.",
+      "Change the cap and follow card A001."
+    ],
+    "?lang=en"
+  ],
+  [
+    "mesa-de-prospectos",
+    "sprout",
+    "ai sales teaching",
+    "JavaScript · Python",
+    [
+      "Mesa de prospectos",
+      "Menu research"
+    ],
+    [
+      "Del menú a una solicitud verificable.",
+      "From a menu mention to a verified request."
+    ],
+    [
+      "En un segundo lote de 24 textos, una búsqueda por palabra produjo 11 falsos positivos. Una lectura de IA con cita literal los evitó en esa muestra. Ambos métodos omitieron un caso.",
+      "On a separate set of 24 texts, keyword search flagged 11 false positives. AI with a literal quote check avoided those false positives in this sample. Both methods missed one case."
+    ],
+    [
+      "Simula una baja y comprueba qué pasa con el borrador.",
+      "Simulate a withdrawal and watch the draft disappear."
+    ],
+    "?lang=en"
+  ],
+  [
+    "catalogo-por-lotes",
+    "layers",
+    "software sales ai",
+    "Python · FastAPI · SQLite",
+    [
+      "Catálogo por lotes",
+      "Price batches"
+    ],
+    [
+      "Dos personas cambian el mismo precio.",
+      "Two reviewers change the same price."
+    ],
+    [
+      "En 20 pares de cambios simultáneos, el servidor local aceptó uno por par y detuvo el otro. La demo reproduce 18 respuestas registradas y distingue un recibo histórico del precio vigente.",
+      "Across 20 pairs of competing edits, my local server accepted one per pair and blocked the other. This demo replays 18 recorded responses and separates an old receipt from a live price."
+    ],
+    [
+      "Sigue el segundo lote y localiza el conflicto.",
+      "Follow the second batch to find the conflict."
+    ],
+    "?lang=en"
+  ],
+  [
+    "cierre-explicable",
+    "chart",
+    "data ai teaching",
+    "SQL · Python · XLSX",
+    [
+      "Cierre explicable",
+      "Balance walkthrough"
+    ],
+    [
+      "El saldo baja. ¿Por qué sube lo vencido?",
+      "The balance fell. Why did past due go up?"
+    ],
+    [
+      "Reconstruí tres cierres por fecha de registro. En la primera semana entran $15,600 MXN en atraso y otros saldos vencidos bajan $14,100. Es posible explicar los $1,500 de diferencia factura por factura.",
+      "I reconstructed three cutoffs by recording date. In week one, MXN 15,600 becomes overdue while other overdue balances fall by 14,100. Trace the 1,500 change invoice by invoice."
+    ],
+    [
+      "Cambia de fecha y busca el movimiento de F09.",
+      "Change the cutoff and look for F09."
+    ],
+    ""
+  ],
+  [
+    "rutas-con-horario",
+    "route",
+    "data operations",
+    "JavaScript · Python",
+    [
+      "Rutas con horario",
+      "Delivery windows"
+    ],
+    [
+      "Una ruta corta también puede llegar tarde.",
+      "A short route can still arrive late."
+    ],
+    [
+      "Para seis paradas con entregas y recolecciones revisé los 720 órdenes posibles. Solo tres respetan la carga y los horarios iniciales. Dos empatan en traslado y hora de regreso.",
+      "I checked all 720 orders for six deliveries with returns. Only three respect the starting capacity and time windows. Two tie on driving time and return time."
+    ],
+    [
+      "Añade cinco minutos a la salida.",
+      "Add five minutes to the departure."
+    ],
+    ""
+  ],
+  [
+    "partes-con-evidencia",
+    "wrench",
+    "ai operations sales",
+    "Node.js · Python",
+    [
+      "Partes con evidencia",
+      "Parts desk"
+    ],
+    [
+      "Una pieza, dos renglones, una sola existencia.",
+      "One part on two lines shares the same stock."
+    ],
+    [
+      "Revisé 39 solicitudes de cotización y 45 partidas. La extracción asistida acertó en 38 solicitudes completas, pero solo 8 quedaron listas para un borrador tras validar código, cantidades, precio y existencias.",
+      "I reviewed 39 quote requests with 45 lines. AI extracted 38 complete requests correctly. Only eight qualified for a draft once part numbers, quantities, price and stock were checked."
+    ],
+    [
+      "En X03, prueba cinco y luego siete piezas.",
+      "In X03, try five parts and then seven."
+    ],
+    ""
+  ],
+  [
+    "respuestas-con-fuente",
+    "book",
+    "ai data",
+    "BM25 · JavaScript",
+    [
+      "Respuestas con fuente",
+      "Support with evidence"
+    ],
+    [
+      "Una guía correcta puede estar vencida.",
+      "A matching guide may be out of date."
+    ],
+    [
+      "En 24 consultas de prueba, el acuerdo entre reglas e IA permitió 10 de 14 respuestas posibles sin una sugerencia errónea en ese lote. Dejé visibles los casos que requieren otra guía o revisión humana.",
+      "On 24 test tickets, agreement between rules and AI allowed 10 of 14 answerable cases without a wrong suggestion in that set. Cases needing another guide or a person stay visible."
+    ],
+    [
+      "Compara los límites de dos versiones de la misma guía.",
+      "Compare limits across two versions of the same guide."
+    ],
+    "?lang=en"
+  ],
+  [
+    "padron-sin-duplicados",
+    "overlap",
+    "data ai",
+    "JavaScript · Python",
+    [
+      "Padrón sin duplicados",
+      "Record linkage"
+    ],
+    [
+      "Compartir teléfono no prueba identidad.",
+      "A shared phone is weak evidence."
+    ],
+    [
+      "Con 53 registros, la lista amplia recuperó 28 de 29 coincidencias conocidas y agregó 14 falsas alarmas. Permito revisar cada propuesta, deshacerla y conservar las fuentes originales.",
+      "With 53 records, a wide search found 28 of 29 known matches and added 14 false alarms. I made every suggestion reviewable and reversible while keeping sources intact."
+    ],
+    [
+      "Prueba una decisión contradictoria en un grupo de tres.",
+      "Try conflicting decisions in a group of three."
+    ],
+    ""
+  ],
+  [
+    "cruce-de-compras",
+    "match",
+    "software operations data",
+    "React · SQLite · HTTP",
+    [
+      "Cruce de compras",
+      "Three-way match"
+    ],
+    [
+      "La factura alcanza el pedido, pero falta mercancía.",
+      "The order fits. The shipment falls short."
+    ],
+    [
+      "La orden admite 120 paquetes, solo llegaron 80 y ya se asignaron 60. Construí una mesa para revisar las entregas parciales antes de liberar otras 40 unidades.",
+      "The order covers 120 packs. Only 80 arrived and 60 are already allocated. I built a review desk to check partial deliveries before clearing another 40."
+    ],
+    [
+      "Recibe 19 paquetes y luego prueba con 20.",
+      "Compare receiving 19 packages with receiving 20."
+    ],
+    ""
+  ],
+  [
+    "avisos-con-permiso",
+    "bell",
+    "software operations",
+    "Python · SQLite · HTTP",
+    [
+      "Avisos con permiso",
+      "Permissioned notices"
+    ],
+    [
+      "Un aviso aprobado todavía se puede cancelar.",
+      "An approved notice can still be cancelled."
+    ],
+    [
+      "Envié 305 peticiones de eventos a una API local. Detectó 25 repeticiones y respetó 10 bajas posteriores a la aprobación. Cero mensajes externos.",
+      "I sent 305 event requests to a local API. It caught 25 replays and honored 10 withdrawals after approval. Zero external messages."
+    ],
+    [
+      "Busca un aviso cancelado y reconstruye su historial.",
+      "Trace a cancelled notice through its event history."
+    ],
+    ""
+  ],
+  [
+    "pruebas-de-extraccion",
+    "brackets",
+    "software ai data",
+    "TypeScript · Node.js",
+    [
+      "Pruebas de extracción",
+      "Extraction tests"
+    ],
+    [
+      "¿Dónde aparece el dato que sugirió la IA?",
+      "Where did the AI find that value?"
+    ],
+    [
+      "En 72 notas de pedido evalué 216 campos, incluidas 79 ausencias. También introduje 216 afirmaciones falsas de una en una para probar el verificador. Una cita requiere comprobar su significado.",
+      "I evaluated 216 fields in 72 order notes, including 79 missing values. I also injected 216 false claims one at a time to test the checker. A quote still needs a meaning check."
+    ],
+    [
+      "Compara una lectura literal con una corrección del pedido.",
+      "Compare the first match with an order correction."
+    ],
+    "english"
+  ],
+  [
+    "pedido-a-taller",
+    "jersey",
+    "operations software teaching",
+    "Node.js · HTTP · SQLite",
+    [
+      "Pedido a taller",
+      "Workshop orders"
+    ],
+    [
+      "Una corrección exige revisar la versión.",
+      "An edit calls for another review."
+    ],
+    [
+      "Una orden de 18 uniformes esconde dorsales repetidos. En la prueba con dos ediciones concurrentes, una se guardó y la segunda recibió un conflicto de versión. También incluí mínimos para empaques.",
+      "An order for 18 jerseys hides duplicate numbers. When I tested two concurrent edits, one was saved and the other returned a version conflict. I also added packaging minimums."
+    ],
+    [
+      "Cambia una talla después de la aprobación.",
+      "Try the English lab on order approval rules."
+    ],
+    "lab/"
+  ],
+  [
+    "guia-de-tallas",
+    "ruler",
+    "sales data software",
+    "HTML · JavaScript · Python",
+    [
+      "Guía de tallas",
+      "Sizing guide"
+    ],
+    [
+      "¿Qué talla corresponde justo en el límite?",
+      "Which size fits right on the boundary?"
+    ],
+    [
+      "Probé 19,683 combinaciones y 1,651 conversiones entre pulgadas y centímetros. La guía distingue medir una prenda en plano de medir su contorno y pide revisar los casos dudosos.",
+      "I checked 19,683 combinations and 1,651 inch conversions. The guide distinguishes measuring a garment flat from measuring its circumference and flags uncertain cases."
+    ],
+    [
+      "Alterna las unidades y conserva la medida.",
+      "Switch units while keeping the measurement."
+    ],
+    ""
+  ],
+  [
+    "fisica-en-ruta",
+    "wave",
+    "teaching data",
+    "Python · SVG · CSV",
+    [
+      "Física en ruta",
+      "Motion lab"
+    ],
+    [
+      "Una predicción falla cuando el carrito regresa.",
+      "A forecast fails when the cart turns back."
+    ],
+    [
+      "Diseñé una práctica de posición, otra de predicción y una de programación. En un recorrido de 51 mediciones el carrito recorre 140 metros y termina 40 metros antes del origen.",
+      "I built lessons on motion, prediction and code. Across 51 samples in one exercise, the cart travels 140 metres and ends 40 metres behind its starting point."
+    ],
+    [
+      "Quita la pausa y compara la rapidez media.",
+      "Fit the first nine points, then test the return journey."
+    ],
+    "lab/"
+  ]
+]

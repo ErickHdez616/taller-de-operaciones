@@ -1,0 +1,14 @@
+{
+  "name": "taller-de-operaciones",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual, static work index with two small experiments and an interactive metal sculpture.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
