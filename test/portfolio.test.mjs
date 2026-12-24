@@ -61,7 +61,7 @@ test('Filters match whole terms',()=>{
 })
 test('The index contains no duplicate project or empty title',()=>{
   assert.equal(new Set(indexKeys).size,indexKeys.length)
-  assert.ok(data.length>=16)
+  assert.ok(data.length>=17)
   for(const [key,symbol,tags,tech,...names] of data){
     assert.match(key,/^[a-z]+(-[a-z]+)*$/)
     assert.ok(symbol&&tags&&tech)
@@ -140,5 +140,14 @@ test('Two-locale notebook and reporting routes',()=>{
   for(const en of [false,true]){
     assert.ok(page(en).includes('buzon-de-prueba/blob/main/lesson.ipynb'))
     assert.ok(page(en).includes('guia-de-tallas/medicion/'))
+  }
+})
+
+test('A teaching and data example links to the correct local language',()=>{
+  for(const en of [false,true]){
+    const s=page(en)
+    assert.ok(s.includes('href="https://erickhdez616.github.io/otra-pregunta/'+(en?'?lang=en':'')+'"'))
+    assert.ok(s.includes('422 de 438')||s.includes('422 of the 438'))
+    assert.ok(s.includes('href="https://github.com/ErickHdez616/otra-pregunta"'))
   }
 })

@@ -1,4 +1,5 @@
 const strokes={
+ mosaic:'M3 3h7v7H3zM14 14h7v7h-7zM14 3v7h7a7 7 0 00-7-7ZM3 14h7v7a7 7 0 01-7-7Z',
  envelope:'M2 5h20v14H2zM2 6l10 8 10-8M2 19l7-7M22 19l-7-7',
  arrow:'M5 19L19 5M5.5 5H19v13.5',
  down:'M12 3v18M4 13l8 8 8-8',

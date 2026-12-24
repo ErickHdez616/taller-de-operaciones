@@ -367,5 +367,28 @@
       "Fit the first nine points, then test the return journey."
     ],
     "lab/"
+  ],
+  [
+    "otra-pregunta",
+    "mosaic",
+    "teaching data",
+    "JavaScript · Python",
+    [
+      "Otra pregunta",
+      "One more question"
+    ],
+    [
+      "Cuatro fórmulas pueden dar siete.",
+      "Four formulas can give you seven."
+    ],
+    [
+      "Preparé doce ejercicios para comparar cómo se cuenta un mosaico. Dos formas de elegir la segunda pregunta dejaron una sola fórmula en 422 de 438 casos simulados que admitían otra prueba.",
+      "I wrote twelve tutor exercises about counting tiles. Two ways to pick a follow-up question left just one formula in 422 of the 438 simulated cases where another question could separate at least two rules."
+    ],
+    [
+      "Con dos franjas, prueba 14 y luego 10.",
+      "Try 14 for two strips, then try 10."
+    ],
+    "?lang=en"
   ]
 ]
