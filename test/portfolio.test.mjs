@@ -89,15 +89,15 @@ for (const en of [false,true]){
   })
   test('Every project has a playable path and a source link, '+language,()=>{
     for(const [key,,,,,,,,english,spanish=''] of data){
-      const demo='https://erickhdez616.github.io/'+key+'/'+(en&&english!=='english'?english:spanish)
-      assert.ok(source.includes('href="'+demo+'"'),demo)
+      const liveUrl='https://erickhdez616.github.io/'+key+'/'+(en&&english!=='english'?english:spanish)
+      assert.ok(source.includes('href="'+liveUrl+'"'),liveUrl)
       assert.ok(source.includes('href="https://github.com/ErickHdez616/'+key+'"'))
     }
     assert.equal((source.match(/<details /g)||[]).length,indexKeys.length)
   })
   test('No remote subresources, form or external script, '+language,()=>{
     assert.doesNotMatch(source,/<form|<iframe|(?:src|poster)="(?:https?:)?\/\//i)
-    for(const name of ['main.js','form.js','models.js','sculpture.js','render.js']){
+    for(const name of ['main.js','form.js','models.js','sculpture.js','render.js','cortex.js','cortex-worker.js']){
       assert.doesNotMatch(asset(name),/fetch\(|new WebSocket|sendBeacon|XMLHttpRequest|localStorage|document\.cookie/)
     }
   })
@@ -139,7 +139,8 @@ test('The bilingual index labels aggregate and synthetic data separately',()=>{
 test('Two-locale notebook and reporting routes',()=>{
   for(const en of [false,true]){
     assert.ok(page(en).includes('buzon-de-prueba/blob/main/lesson.ipynb'))
-    assert.ok(page(en).includes('guia-de-tallas/medicion/'))
+    assert.ok(page(en).includes('guia-de-tallas/medicion/'+(en?'?lang=en':'')+'"'))
+    assert.ok(page(en).includes('fisica-en-ruta/turn/'+(en?'':'?lang=es')+'"'))
   }
 })
 
@@ -164,7 +165,8 @@ test('Bilingual exercise links stay inside the right case and keep the language'
   for(const en of [false,true]){
     const body=page(en)
     for(const [key,folder,es,eng] of [
-      ['anaquel-claro','handout','Hoja práctica','Worksheet'],
+      ['anaquel-claro','handout','Hoja de compras','Worksheet'],
+      ['partes-con-evidencia','valor','Costo de automatizar','Automation costs'],
       ['catalogo-por-lotes','doble','Caja 2D','2D checkout'],
       ['lista-al-cierre','modulo','Diez sesiones','Ten sessions']
     ]){
@@ -198,4 +200,55 @@ test('Every project has distinct names, links, a prompt and a link copy target',
       }
     }
   }
+})
+
+import {buildCortex} from '../docs/cortex.js'
+for(const [level,n,tri] of [[1,131845,257030],[.5,104533,203962]]){
+ const {vertices:points,indices:ids}=buildCortex(level)
+ test('Every shell, conductor and node is finite and indexed at detail '+level,()=>{
+   assert.equal(points.length,n*8)
+   assert.ok(points.every(Number.isFinite))
+   assert.equal(ids.length,tri*3)
+   assert.ok(ids instanceof Uint32Array && ids.every(x=>x<n))
+   const used=new Set(ids)
+   assert.equal(used.size,n)
+ })
+ test('Unit normals and complete angular coverage at detail '+level,()=>{
+   let radius=0
+   for(let j=0;j<points.length;j+=8){
+     assert.ok(Math.abs(Math.hypot(...points.subarray(j+3,j+6))-1)<.00001)
+     radius=Math.max(radius,Math.hypot(...points.subarray(j,j+3)))
+   }
+   assert.ok(radius*4.064/Math.sqrt(36-radius*radius)<1)
+   assert.ok(1.92*radius<6-radius)
+ })
+ test('Seeded paths repeat exactly at detail '+level,()=>{
+    const second=buildCortex(level)
+    assert.deepEqual(points,second.vertices)
+    assert.deepEqual(ids,second.indices)
+ })
+}
+test('Only supported detail presets can allocate cortical geometry',()=>{
+  for(const x of [-2,0,2,NaN,Infinity,'1'])assert.throws(()=>buildCortex(x),RangeError)
+})
+test('The WebP poster restores the brain without scripts',()=>{
+ const file=readFileSync(new URL('../docs/sinapsis.webp',import.meta.url))
+ assert.equal(file.subarray(8,12).toString('ascii'),'WEBP')
+ for(const en of [true,false])assert.ok(page(en).includes('sinapsis.webp'))
+})
+
+test('A pure worker computes the changing surface without remote assets',()=>{
+  const worker=asset('cortex-worker.js')
+  assert.ok(worker.includes('vertices.buffer,indices.buffer'))
+  assert.ok(asset('sculpture.js').includes("new URL('./cortex-worker.js'"))
+})
+test('The first pose has a copper and a blue hemisphere and no facial mesh',()=>{
+  const {vertices}=buildCortex(.5)
+  let l=0,r=0
+  for(let i=0;i<vertices.length;i+=8){
+    if(vertices[i]<0&&vertices[i+6]===6)l++
+    if(vertices[i]>0&&vertices[i+6]===7)r++
+  }
+  assert.ok(l>40000 && r>10000)
+  for(const en of [true,false])assert.ok(page(en).includes(en?'a brain':'un cerebro'))
 })

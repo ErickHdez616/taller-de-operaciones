@@ -17,10 +17,11 @@ export function page(en=false){
   const language=t('es-MX','en')
   const title=t('Erick Hernández — Software, datos e IA aplicada','Erick Hernández — Software, data and applied AI')
   const description=t(
-    'Explora mis proyectos de software, datos e inteligencia artificial. Prueba dos decisiones de negocio con datos ficticios y consulta cómo medí cada resultado.',
-    'Explore my software, data and AI projects. Try two business decisions with fictional data, then follow each result to the tests and source code.')
+    'Soy Erick Hernández. Desarrollo software para compras, inventarios y análisis de datos. Aquí reúno veinte trabajos y su código.',
+    'I’m Erick Hernández. I build software for purchasing, inventory and data analysis. Here are twenty projects and their source code.')
   const exercises={
-    'anaquel-claro':['handout','Hoja práctica','Worksheet'],
+    'partes-con-evidencia':['valor','Costo de automatizar','Automation costs'],
+    'anaquel-claro':['handout','Hoja de compras','Worksheet'],
     'catalogo-por-lotes':['doble','Caja 2D','2D checkout'],
     'lista-al-cierre':['modulo','Diez sesiones','Ten sessions']
   }
@@ -31,24 +32,23 @@ export function page(en=false){
     return `\n          <a href="${link}">${t(es,eng)} ${icon('arrow')}</a>`
   }
   const index=data.map(([key,symbol,tags,tech,label,question,result,task,english,spanish=''],j)=>{
-    const lang=english==='english'?'EN':en&&!english?'ES':''
+    const lang=!en&&key==='pruebas-de-extraccion'?'EN':en&&!english?'ES':''
     const suffix=en&&english!=='english'?english:spanish
     const visit=base+key+'/'+suffix
-    const call=t('Abrir demo','Try demo')+(lang?' · '+lang:'')
+    const call=task[i]+(lang?' · '+lang:'')
     const number=String(j+1).padStart(2,'0')
     return `<details data-tags="${tags}" id="${key}">
       <summary>
-        <span class="mini-icon">${icon(symbol)}</span>
+        <span class="project-visual"><img class="screen" src="${url}vistas/${number}.webp" width="896" height="578" loading="lazy" alt="${t('Interfaz de ','Interface for ')}${label[i]}"></span>
         <span class="line-copy"><span class="project-title">${label[i]}</span><span class="subline">${question[i]}</span></span>
         <span class="expand">${icon('plus')}</span>
       </summary>
       <div class="detail">
-        <div class="capt">${number}  /  ${tech}</div>
+        <div class="capt">${tech}</div>
         <p>${result[i]}</p>
-        <p class="tip">${task[i]}</p>
         <div class="actions">
           <a class="bright" href="${visit}" aria-label="${call} · ${label[i]}">${call} ${icon('arrow')}</a>
-          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/turn/" lang="en">p5.js lesson ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/" lang="es">${t('Comparar visitas','Analytics · ES')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}${key==='lista-al-cierre'?`\n          <a href="${base}${key}/${i?'?lang=en':''}#workshop">${t('Taller de 90 min','90-minute workshop')} ${icon('arrow')}</a>`:''}${key==='la-caja-de-fruta'?`\n          <a href="${base}${key}/qa/" lang="en">QA lab ${icon('arrow')}</a>`:''}${explore(key)}
+          <a href="${source}/${key}" aria-label="${t('Código','Source')} · ${label[i]}">${t('Código','Source')} ${icon('arrow')}</a>${key==='fisica-en-ruta'?`\n          <a href="${base}${key}/${en?'?lang=en':''}" lang="${en?'en':'es'}">${t('Movimiento','Motion')} ${icon('arrow')}</a>`:''}${key==='guia-de-tallas'?`\n          <a href="${base}${key}/medicion/${en?'?lang=en':''}" lang="${en?'en':'es'}">${t('Comparar visitas','Compare visits')} ${icon('arrow')}</a>`:''}${key==='buzon-de-prueba'?`\n          <a href="${source}/${key}/blob/main/lesson.ipynb" lang="en">Notebook ${icon('arrow')}</a>`:''}${key==='lista-al-cierre'?`\n          <a href="${base}${key}/${i?'?lang=en':''}#workshop">${t('Taller de 90 min','90-minute workshop')} ${icon('arrow')}</a>`:''}${key==='la-caja-de-fruta'?`\n          <a href="${base}${key}/qa/${en?'':'?lang=es'}" lang="${en?'en':'es'}">${t('Revisión del diálogo','Dialogue review')} ${icon('arrow')}</a>`:''}${explore(key)}
           <button type="button" class="copy" data-copy="${key}" aria-label="${t('Copiar enlace de','Copy link for')} ${label[i]}" hidden>${icon('copy')}</button>
         </div>
       </div>
@@ -60,7 +60,7 @@ export function page(en=false){
   const group=filters.map(([id,es,eng])=>`<button type="button" data-filter="${id}" aria-pressed="${id==='all'}">${t(es,eng)}</button>`).join('')
   const route=(id,fragment='')=>base+data[id][0]+'/'+(en?'?lang=en':'')+fragment
   const workshop=(id,min)=>`<div class="actions">
-    <a class="bright" href="${route(id)}" aria-label="${t('Demo completa','Full demo')} · ${data[id][4][i]}">${t('Demo completa','Full demo')} ${icon('arrow')}</a>
+    <a class="bright" href="${route(id)}" aria-label="${t(id?'Ver la carta':'Ver el inventario',id?'Read the menu':'Open inventory')} · ${data[id][4][i]}">${t(id?'Ver la carta':'Ver el inventario',id?'Read the menu':'Open inventory')} ${icon('arrow')}</a>
     <a href="${route(id,'#workshop')}" aria-label="${t('Taller','Workshop')} · ${data[id][4][i]}">${t('Taller','Workshop')} · ${min} min ${icon('arrow')}</a>
   </div>`
   const opening=quote(5)
@@ -69,7 +69,7 @@ export function page(en=false){
    </div>`).join('')
   const states=['menu','asked','out'].map((id,k)=>`<button type="button" disabled data-action="${id}" aria-pressed="${k===0}">${t(['Solo menú','Solicitud','Baja'],['Menu','Requested','Opt-out'])[k]}</button>`).join('')
   const profile=t('Perfil','About')
-  const cases=t('Casos','Cases')
+  const cases=t('Proceso','Process')
   const archive=t('Proyectos','Projects')
   const named=t('Erick Hernández, ir al inicio','Erick Hernández, back to top')
   return `<!doctype html>
@@ -77,15 +77,16 @@ export function page(en=false){
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080809">
+  <meta name="theme-color" content="#07090b">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="${url}type/manrope/manrope.woff2">
   <meta name="referrer" content="no-referrer">
   <title>${title}</title>
   <meta name="description" content="${description}">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
-  <meta property="og:image" content="${base}${slug}/perfil.jpg">
-  <meta property="og:image:alt" content="Erick Hernández">
+  <meta property="og:image" content="${base}${slug}/portada.jpg">
+  <meta property="og:image:alt" content="${t('Erick Hernández y Sinapsis','Erick Hernández and Synapse')}">
   <meta property="og:url" content="${base}${slug}/${en?'en/':''}">
   <link rel="icon" href="${url}mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${url}design.css">
@@ -98,48 +99,58 @@ export function page(en=false){
   <div class="bound head">
     <a href="#inicio" class="identity" aria-label="${named}">${mark}</a>
     <nav aria-label="${t('Secciones','Sections')}">
-      <a href="#casos">${cases}</a><a href="#proyectos">${archive}</a><a href="#perfil">${profile}</a>
+      <a href="#proyectos">${archive}</a><a href="#casos">${cases}</a><a href="#perfil">${profile}</a>
     </nav>
     <div class="tools">
       <a class="switch" id="language" href="${en?'../':'en/'}" lang="${t('en','es')}" hreflang="${t('en','es')}" aria-label="${t('English version','Versión en español')}">${icon('circle')}${t('EN','ES')}</a>
-      <a class="profile-link" href="${source}" aria-label="${t('Perfil de código de Erick','Erick’s code profile')}">GitHub ${icon('arrow')}</a>
+      <a class="profile-link" href="${source}" aria-label="${t('Perfil de código de Erick','Erick’s code profile')}">${t('Código','Source')} ${icon('arrow')}</a>
     </div>
   </div>
 </header>
 <main id="main">
   <section class="bound hero" aria-labelledby="name">
     <div class="intro">
-      <div class="capline"><a class="photo" href="#perfil" aria-label="${profile}"><img width="40" height="40" src="${url}perfil.jpg" alt=""></a>
-        <span>${t('Software, datos e IA aplicada','Software, data & applied AI')}</span>
-      </div>
       <h1 id="name">Erick<br><span>Hernández</span></h1>
-      <p>${t('Construyo herramientas para decidir qué comprar, qué automatizar y cuándo conviene que una persona revise el resultado.','I build tools to help teams decide what to buy, what to automate and when a person should step in.')}</p>
+      <p>${t('Escribo software para leer pedidos, cruzar facturas y revisar lo que devuelve la IA.','I build software to read orders, match invoices and check what AI gets right.')}</p>
       <div class="hero-actions">
-        <a class="primary" href="#casos">${t('Probar dos casos','Try two cases')} ${icon('down')}</a>
-        <a class="secondary" href="#proyectos">${t('Ver proyectos','View projects')} <span>${String(data.length).padStart(2,'0')}</span></a>
+        <a class="primary" href="#proyectos">${t('Ver proyectos','See my work')} ${icon('down')}</a>
       </div>
     </div>
     <figure class="sculpture">
-      <img class="fallback" src="${url}nudo.svg" alt="" height="880" width="880">
-      <canvas width="850" height="850" tabindex="0" role="img" aria-label="${t('Escultura metálica en 3D. Arrastra o usa las flechas para girar. Pulsa Inicio para centrar.','3D metal sculpture. Drag or use arrow keys to turn. Press Home to recenter.')}"></canvas>
+      <img class="fallback" src="${url}sinapsis.webp" alt="${t('Sinapsis. Un cerebro combina pliegues de cobre con circuitos de titanio azul.','Synapse. A brain with copper folds and blue titanium circuits.')}" height="1024" width="1024" fetchpriority="high">
+      <canvas width="850" height="850" tabindex="0" role="img" aria-label="${t('Sinapsis, un cerebro de cobre y titanio azul. Arrastra o usa las flechas para girar. Pulsa Inicio para centrar.','Synapse, a brain made of copper and blue titanium. Drag or use arrow keys to turn. Press Home to recenter.')}"></canvas>
       <figcaption hidden>
         <button id="toggle-motion" type="button" aria-label="${t('Pausar giro','Pause rotation')}">${icon('play')}${icon('pause')}</button>
-        <output>${t('Nudo','Knot')} / 01</output>
+        <output>${t('Sinapsis','Synapse')}</output>
         <button type="button" id="next-form" aria-label="${t('Cambiar forma','Change shape')}">${icon('next')}</button>
       </figcaption>
     </figure>
   </section>
+  <section class="bound block library" id="proyectos" aria-labelledby="index-title">
+    <div class="section-title">
+      <div>
+      <h2 id="index-title">${archive}<sup>${data.length}</sup></h2></div>
+      <p>${t('Preparé los pedidos, facturas y conversaciones con datos sintéticos. En Ventas por canal trabajé con estadísticas públicas.','I wrote orders, invoices and conversations using synthetic data. For Orders by channel I used official public statistics.')}</p>
+    </div>
+    <div class="toolbar" hidden>
+      <div class="filters" role="group" aria-label="${t('Filtrar por tema','Filter by topic')}">${group}</div>
+      <div class="perspective"><button type="button" id="view-mode" aria-controls="collection">${t('Vista de lista','List view')}</button>
+      <output id="count" aria-live="polite">${data.length} / ${data.length}</output></div>
+    </div>
+    <div class="catalog" id="collection">${index}</div>
+    <div id="copied" role="status"></div>
+  </section>
   <section class="bound block cases" id="casos" aria-labelledby="cases-title">
     <div class="section-title">
-      <div><div class="eyebrow">01 <span></span> ${t('Casos interactivos','Interactive cases')}</div>
-      <h2 id="cases-title">${t('Dos decisiones<br>de todos los días.','Two everyday<br>decisions.')}</h2></div>
-      <p>${t('Cambia un dato y revisa el resultado. Los ejemplos son ficticios y se ejecutan en tu navegador.','Change one detail and check the result. Both examples use fictional data and run in your browser.')}</p>
+      <div>
+      <h2 id="cases-title">${t('Dos decisiones','Two decisions')}</h2></div>
+      <p>${t('Una tarjeta más cambia el proveedor. Una palabra en la nota cambia si se puede responder.','One extra card changes the supplier. A few words in a note decide whether I can reply.')}</p>
     </div>
     <div class="featured">
       <article id="compra">
-        <div class="eyebrow">${icon('boxes')} ${t('Compras','Purchasing')} · A001</div>
-        <h3>${t('¿Qué paquete<br>requiere menos dinero?','Which pack<br>costs less today?')}</h3>
-        <p>${t('N vende 12 tarjetas a $8 cada una. S vende 5 a $10 cada una y cobra $5 por envío. Los paquetes son indivisibles.','N sells 12 cards at $8 each. S sells 5 at $10 each, plus $5 per order for shipping. Cards only come in full packs.')}</p>
+        <div class="eyebrow">${icon('boxes')} ${t('Compras','Purchasing')}</div>
+        <h3>${t('Una tarjeta cambia<br>la compra.','One more card<br>changes the order.')}</h3>
+        <p>${t('El paquete N trae 12 tarjetas por $96. El S trae 5 por $50 más $5 de envío por pedido. Para seis tarjetas, dos paquetes S cuestan $105. Uno de N cuesta $96.','Pack N has 12 cards for $96. Pack S has 5 for $50 plus $5 shipping per order. For six cards, two S packs cost $105. One N pack costs $96.')}</p>
         <div class="interactive">
           <div class="quantity">
             <span>${t('Tarjetas que faltan','Cards needed')}</span>
@@ -155,9 +166,9 @@ export function page(en=false){
         ${workshop(0,30)}
       </article>
       <article id="permiso">
-        <div class="eyebrow">${icon('sprout')} ${t('Ventas','Sales')} · F26</div>
-        <h3>${t('¿Cuándo preparo<br>una respuesta?','When should<br>I draft a reply?')}</h3>
-        <p>${t('Un restaurante sirve microverdes. Prueba qué cambia cuando pide una ficha de producto o retira su solicitud.','A restaurant serves microgreens. See what changes when someone asks for a product sheet or withdraws the request.')}</p>
+        <div class="eyebrow">${icon('sprout')} ${t('Ventas','Sales')}</div>
+        <h3>${t('El menú y<br>el permiso.','The menu and<br>the request.')}</h3>
+        <p>${t('Que una cocina sirva microverdes me da una pista. Para preparar una respuesta necesito que alguien haya pedido la ficha de producto.','A dish with microgreens tells me something about a kitchen. I only draft a reply if someone asks for a product sheet.')}</p>
         <div class="interactive">
           <div class="toggle" role="group" aria-label="${t('Estado de solicitud','Request status')}">${states}</div>
           <div class="receipt"><span class="stamp">${icon('sprout')}</span>
@@ -168,20 +179,7 @@ export function page(en=false){
         ${workshop(1,25)}
       </article>
     </div>
-    <noscript>${t('Activa JavaScript para cambiar los ejemplos. Puedes leer los proyectos y abrir el código sin activarlo.','Turn on JavaScript to change the examples. You can read project summaries and follow source links without it.')}</noscript>
-  </section>
-  <section class="bound block library" id="proyectos" aria-labelledby="index-title">
-    <div class="section-title">
-      <div><div class="eyebrow">02 <span></span> ${t('Índice de trabajo','Work index')}</div>
-      <h2 id="index-title">${archive}<sup>${data.length}</sup></h2></div>
-      <p>${t('Abre cada proyecto para ver qué medí, repetir una prueba o leer el código. Usé datos sintéticos y, para el estudio de ventas por canal, estadísticas públicas.','Open a project to see what I measured, repeat a test or inspect the code. I used synthetic data and, for the orders study, official public statistics.')}</p>
-    </div>
-    <div class="toolbar" hidden>
-      <div class="filters" role="group" aria-label="${t('Filtrar por tema','Filter by topic')}">${group}</div>
-      <output id="count" aria-live="polite">${data.length} / ${data.length}</output>
-    </div>
-    <div class="catalog">${index}</div>
-    <div id="copied" role="status"></div>
+    <noscript>${t('Los controles requieren JavaScript. El catálogo y sus enlaces siguen disponibles.','JavaScript is needed for the controls. The project index and links are available without it.')}</noscript>
   </section>
   <section class="bound block about" id="perfil" aria-labelledby="about-title">
     <div class="portrait">
@@ -189,11 +187,10 @@ export function page(en=false){
       <span>${icon('pin')} ${t('México','Mexico')}</span>
     </div>
     <div class="story">
-      <div class="eyebrow">03 <span></span> ${t('Sobre mí','About me')}</div>
       <h2 id="about-title">${t('Soy Erick.','I’m Erick.')}</h2>
-      <p>${t('Estudié Ingeniería en Computación. Mi trabajo con IA generativa empezó con preguntas muy concretas. ¿De dónde salió una cifra? ¿Qué cambió entre dos versiones de un reporte?','I studied computer engineering. My work with generative AI started with practical questions. Where did a number come from? What changed between two versions of a report?')}</p>
-      <p>${t('Llevo dos años aplicando IA a problemas reales. He trabajado en la consolidación de reportes de varios autores y en herramientas internas de consulta. Aquí recreo problemas cotidianos con ejemplos propios y apoyo de IA.','I’ve spent two years applying AI to real work, including consolidating reports from multiple authors and building internal self-service tools. Here I recreate everyday problems with original examples and AI assistance.')}</p>
-      <p>${t('Empiezo con una regla sencilla, comparo su resultado con otra solución y pruebo cómo falla. Por eso cada proyecto incluye un caso que puedes poner a prueba.','I start with a simple rule, compare it to an alternative and test how it breaks. Each project includes a scenario you can challenge yourself.')}</p>
+      <p>${t('Estudié Ingeniería en Computación. Llevo dos años trabajando con IA generativa. Una de mis primeras tareas fue reunir en un mismo reporte lo que varias personas escribían por separado.','I studied computer engineering. I’ve been working with generative AI for two years. One of my first assignments was to bring several authors’ contributions into a single report.')}</p>
+      <p>${t('Quería poder volver de cada cifra al párrafo que la explicaba. De ahí viene mi costumbre de dejar el dato original al lado de la respuesta.','I wanted to get from any number in that report back to the paragraph that explained it. That’s why I like to keep source material next to the answer.')}</p>
+      <p>${t('En mis proyectos personales uso IA para programar y revisar el código. También disfruto enseñar. La lámpara de Física en ruta nació de una pregunta que se puede resolver con un dibujo.','I use AI to help write and review code in my own projects. I also enjoy teaching. The lamp in Motion and light comes from a question you can answer with a drawing.')}</p>
       <div class="hero-actions">
         <a class="primary" href="${source}">${t('Ver mi código','Explore my code')} ${icon('arrow')}</a>
         <button type="button" class="secondary" data-copy="inicio" hidden>${t('Copiar enlace','Copy link')} ${icon('copy')}</button>

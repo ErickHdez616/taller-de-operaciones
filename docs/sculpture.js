@@ -1,21 +1,46 @@
 import {renderer} from './render.js'
 
 const poses=[
+  {model:0, count:160, angles:[-.088,.259,-.143], zoom:4.064},
+  {model:3, count:136, angles:[-.23,-.6,.22], zoom:3.73},
   {model:2, count:162, angles:[-.24,-.49,.45], zoom:3.38},
-  {model:1, count:144, angles:[-.49,.51,-.42], zoom:3.72},
-  {model:3, count:136, angles:[-.23,-.6,.22], zoom:3.73}
+  {model:1, count:144, angles:[-.49,.51,-.42], zoom:3.72}
 ]
 
-export function sculpture(stage){
+// Build the mesh away from the UI. The still pose stays in place until
+// its moving counterpart is ready; no scene data leaves the page.
+function loadGeometry(quality) {
+  if(typeof Worker==='undefined')return Promise.resolve(null)
+  return new Promise(resolve=>{
+    let worker,timer
+    function finish(value){
+      clearTimeout(timer)
+      if(worker)worker.terminate()
+      resolve(value)
+    }
+    try{
+      worker=new Worker(new URL('./cortex-worker.js',import.meta.url),{type:'module'})
+      worker.onmessage=e=>finish(e.data)
+      worker.onmessageerror=()=>finish(null)
+      worker.onerror=e=>{e.preventDefault();finish(null)}
+      timer=setTimeout(()=>finish(null),14000)
+      worker.postMessage(quality)
+    }catch{finish(null)}
+  })
+}
+
+export async function sculpture(stage){
   const canvas=stage.querySelector('canvas')
   const pause=stage.querySelector('#toggle-motion')
   const next=stage.querySelector('#next-form')
   const indicator=stage.querySelector('output')
   const motion=matchMedia('(prefers-reduced-motion: reduce)')
   const language=document.documentElement.lang==='en'
-  const names=language?['Knot','Orbit','Loop']:['Nudo','Órbita','Lazo']
+  const names=language?['Synapse','Loop','Knot','Orbit']:['Sinapsis','Lazo','Nudo','Órbita']
   const counts=poses.map(({count})=>Math.min(count,innerWidth<620?120:Infinity))
   const low=matchMedia('(pointer:coarse)').matches
+  if(!canvas.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true,powerPreference:'low-power'}))return
+  const geometry=await loadGeometry(counts[0]<140 ? .5 : 1)
   let engine, lost=false, index=0, playing=!motion.matches
   let pending=0, previous=null, time=0, onScreen=true
   let spin=0, aim=0, tilt=0, tiltAim=0, grip=null, transitionTime=0
@@ -34,7 +59,7 @@ export function sculpture(stage){
     if(size>0 && size!==canvas.width){
       canvas.width=canvas.height=size
       const {angles:[a,b,c],zoom}=poses[index]
-      engine.draw(a+spin+.29*Math.sin(time*.35),b+tilt+.17*Math.sin(time*.52),c+.125*time,zoom)
+      engine.draw(a+spin+.29*Math.sin(time*.35),b+tilt+.17*Math.sin(time*.52),c+(index ? .125*time : 0),zoom,time)
     }
     invalidate()
   }
@@ -50,18 +75,26 @@ export function sculpture(stage){
     tilt+=(tiltAim-tilt)*mix
     const {angles:[yaw,pitch,roll],zoom}=poses[index]
     const enter=motion.matches?0:Math.max(0,1-(now-transitionTime)/750)**3
-    engine.draw(yaw+spin+.29*Math.sin(time*.35)+.6*enter,
-      pitch+tilt+.17*Math.sin(time*.52),
-      roll+.125*time-.38*enter, zoom*(1-.135*enter))
+    if(index===0){
+      engine.draw(yaw+spin+.256*Math.sin(.29*time)+.085*enter,
+        pitch+tilt+.142*Math.sin(.401*time), roll+.068*Math.sin(.41*time),zoom*(1-.05*enter),time)
+    }else{
+      engine.draw(yaw+spin+.29*Math.sin(time*.35)+.6*enter,
+        pitch+tilt+.17*Math.sin(time*.52),
+        roll+.125*time-.38*enter, zoom*(1-.135*enter),time)
+    }
     if(playing || enter>0 || Math.abs(spin-aim)+Math.abs(tilt-tiltAim)>.001) invalidate()
     else previous=null
   }
   function labels(){
+    canvas.setAttribute('aria-label',names[index]+(language?
+      (index?' — Metal sculpture. ':' — A brain made of copper folds and blue circuits. ')+( 'Drag or use arrow keys. Press Home to recenter.'):
+      (index?' — Escultura metálica. ':' — Cerebro con pliegues de cobre y circuitos azules. ')+('Arrastra o usa las flechas para girar. Pulsa Inicio para centrar.')))
     const label=playing?(language?'Pause rotation':'Pausar giro'):(language?'Play rotation':'Activar giro')
     pause.setAttribute('aria-label',label)
     pause.title=label
     pause.dataset.playing=String(playing)
-    indicator.textContent=names[index]+'  /  0'+(index+1)
+    indicator.textContent=names[index]
     const nextName=names[(index+1)%poses.length]
     const nextAction=language?'Show '+nextName:'Ver '+nextName
     next.setAttribute('aria-label',nextAction)
@@ -75,7 +108,7 @@ export function sculpture(stage){
   }
   function setup(){
     const {model}=poses[index]
-    try {engine=renderer(canvas,model,counts[index])} catch {engine=null}
+    try {engine=renderer(canvas,model,counts[index],geometry)} catch {engine=null}
     if(!engine){fallback();return}
     lost=false
     stage.classList.add('ready')

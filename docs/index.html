@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080809">
+  <meta name="theme-color" content="#07090b">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./type/manrope/manrope.woff2">
   <meta name="referrer" content="no-referrer">
   <title>Erick Hernández — Software, datos e IA aplicada</title>
-  <meta name="description" content="Explora mis proyectos de software, datos e inteligencia artificial. Prueba dos decisiones de negocio con datos ficticios y consulta cómo medí cada resultado.">
+  <meta name="description" content="Soy Erick Hernández. Desarrollo software para compras, inventarios y análisis de datos. Aquí reúno veinte trabajos y su código.">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Erick Hernández — Software, datos e IA aplicada">
-  <meta property="og:description" content="Explora mis proyectos de software, datos e inteligencia artificial. Prueba dos decisiones de negocio con datos ficticios y consulta cómo medí cada resultado.">
-  <meta property="og:image" content="https://erickhdez616.github.io/taller-de-operaciones/perfil.jpg">
-  <meta property="og:image:alt" content="Erick Hernández">
+  <meta property="og:description" content="Soy Erick Hernández. Desarrollo software para compras, inventarios y análisis de datos. Aquí reúno veinte trabajos y su código.">
+  <meta property="og:image" content="https://erickhdez616.github.io/taller-de-operaciones/portada.jpg">
+  <meta property="og:image:alt" content="Erick Hernández y Sinapsis">
   <meta property="og:url" content="https://erickhdez616.github.io/taller-de-operaciones/">
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./design.css">
@@ -24,48 +25,386 @@
   <div class="bound head">
     <a href="#inicio" class="identity" aria-label="Erick Hernández, ir al inicio"><svg aria-hidden="true" class="mark" viewBox="0 0 50 30" fill="currentColor"><path d="M3 2h20l-2 5H1Zm-2 10h22l-2 5H1Zm0 10h19l-2 5H1ZM27 2h5.7l-2.2 10H41l2.2-10H49l-5.5 25H38l2-10H29.5l-2.2 10h-5.6z"/></svg></a>
     <nav aria-label="Secciones">
-      <a href="#casos">Casos</a><a href="#proyectos">Proyectos</a><a href="#perfil">Perfil</a>
+      <a href="#proyectos">Proyectos</a><a href="#casos">Proceso</a><a href="#perfil">Perfil</a>
     </nav>
     <div class="tools">
       <a class="switch" id="language" href="en/" lang="en" hreflang="en" aria-label="English version"><svg aria-hidden="true" class="icon circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2a10 10 0 110 20A10 10 0 0112 2ZM2 12h20M12 2c6 5 6 15 0 20-6-5-6-15 0-20Z"/></svg>EN</a>
-      <a class="profile-link" href="https://github.com/ErickHdez616" aria-label="Perfil de código de Erick">GitHub <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+      <a class="profile-link" href="https://github.com/ErickHdez616" aria-label="Perfil de código de Erick">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
     </div>
   </div>
 </header>
 <main id="main">
   <section class="bound hero" aria-labelledby="name">
     <div class="intro">
-      <div class="capline"><a class="photo" href="#perfil" aria-label="Perfil"><img width="40" height="40" src="./perfil.jpg" alt=""></a>
-        <span>Software, datos e IA aplicada</span>
-      </div>
       <h1 id="name">Erick<br><span>Hernández</span></h1>
-      <p>Construyo herramientas para decidir qué comprar, qué automatizar y cuándo conviene que una persona revise el resultado.</p>
+      <p>Escribo software para leer pedidos, cruzar facturas y revisar lo que devuelve la IA.</p>
       <div class="hero-actions">
-        <a class="primary" href="#casos">Probar dos casos <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v18M4 13l8 8 8-8"/></svg></a>
-        <a class="secondary" href="#proyectos">Ver proyectos <span>20</span></a>
+        <a class="primary" href="#proyectos">Ver proyectos <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v18M4 13l8 8 8-8"/></svg></a>
       </div>
     </div>
     <figure class="sculpture">
-      <img class="fallback" src="./nudo.svg" alt="" height="880" width="880">
-      <canvas width="850" height="850" tabindex="0" role="img" aria-label="Escultura metálica en 3D. Arrastra o usa las flechas para girar. Pulsa Inicio para centrar."></canvas>
+      <img class="fallback" src="./sinapsis.webp" alt="Sinapsis. Un cerebro combina pliegues de cobre con circuitos de titanio azul." height="1024" width="1024" fetchpriority="high">
+      <canvas width="850" height="850" tabindex="0" role="img" aria-label="Sinapsis, un cerebro de cobre y titanio azul. Arrastra o usa las flechas para girar. Pulsa Inicio para centrar."></canvas>
       <figcaption hidden>
         <button id="toggle-motion" type="button" aria-label="Pausar giro"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4l13 8-13 8z"/></svg><svg aria-hidden="true" class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14m8-14v14"/></svg></button>
-        <output>Nudo / 01</output>
+        <output>Sinapsis</output>
         <button type="button" id="next-form" aria-label="Cambiar forma"><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5l10 7-10 7zM19 5v14"/></svg></button>
       </figcaption>
     </figure>
   </section>
+  <section class="bound block library" id="proyectos" aria-labelledby="index-title">
+    <div class="section-title">
+      <div>
+      <h2 id="index-title">Proyectos<sup>20</sup></h2></div>
+      <p>Preparé los pedidos, facturas y conversaciones con datos sintéticos. En Ventas por canal trabajé con estadísticas públicas.</p>
+    </div>
+    <div class="toolbar" hidden>
+      <div class="filters" role="group" aria-label="Filtrar por tema"><button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="ai" aria-pressed="false">IA</button><button type="button" data-filter="operations" aria-pressed="false">Operaciones</button><button type="button" data-filter="sales" aria-pressed="false">Ventas</button><button type="button" data-filter="data" aria-pressed="false">Datos</button><button type="button" data-filter="software" aria-pressed="false">Software</button><button type="button" data-filter="teaching" aria-pressed="false">Talleres</button></div>
+      <div class="perspective"><button type="button" id="view-mode" aria-controls="collection">Vista de lista</button>
+      <output id="count" aria-live="polite">20 / 20</output></div>
+    </div>
+    <div class="catalog" id="collection"><details data-tags="operations ai teaching" id="anaquel-claro">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/01.webp" width="896" height="578" loading="lazy" alt="Interfaz de Anaquel claro"></span>
+        <span class="line-copy"><span class="project-title">Anaquel claro</span><span class="subline">Una tarjeta más cambia la compra</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Node.js · CSV</div>
+        <p>Construí un comparador para 1,248 artículos. De 2,496 ofertas, el presupuesto de $18,000 MXN da para 88 compras. El flete y los paquetes completos cambian cuál conviene.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/anaquel-claro/" aria-label="Planear la compra · Anaquel claro">Planear la compra <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/anaquel-claro" aria-label="Código · Anaquel claro">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/anaquel-claro/handout/">Hoja de compras <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="anaquel-claro" aria-label="Copiar enlace de Anaquel claro" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="ai sales teaching" id="mesa-de-prospectos">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/02.webp" width="896" height="578" loading="lazy" alt="Interfaz de Mesa de prospectos"></span>
+        <span class="line-copy"><span class="project-title">Mesa de prospectos</span><span class="subline">Un ingrediente en el menú no es un pedido</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · Python</div>
+        <p>Busqué microverdes en 24 textos. La búsqueda literal marcó once que no correspondían. Al pedirle a la IA la frase exacta del plato, descarté esos once y conservé ocho de las nueve menciones pertinentes.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/mesa-de-prospectos/#challenge" aria-label="Leer las citas · Mesa de prospectos">Leer las citas <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/mesa-de-prospectos" aria-label="Código · Mesa de prospectos">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="mesa-de-prospectos" aria-label="Copiar enlace de Mesa de prospectos" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="data sales" id="ventas-por-canal">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/03.webp" width="896" height="578" loading="lazy" alt="Interfaz de Ventas por canal"></span>
+        <span class="line-copy"><span class="project-title">Ventas por canal</span><span class="subline">La brecha depende de lo que se cuente</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Python · SQL · SVG</div>
+        <p>Comparé 840 tasas de 27 países y su agregado. En 2024, la distancia entre empresas grandes y pequeñas fue de 14.78 puntos porcentuales para los pedidos web y de 27.10 al incluir el intercambio electrónico de datos.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/ventas-por-canal/" aria-label="Ver la serie · Ventas por canal">Ver la serie <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/ventas-por-canal" aria-label="Código · Ventas por canal">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="ventas-por-canal" aria-label="Copiar enlace de Ventas por canal" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="software sales ai" id="catalogo-por-lotes">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/04.webp" width="896" height="578" loading="lazy" alt="Interfaz de Catálogo por lotes"></span>
+        <span class="line-copy"><span class="project-title">Catálogo por lotes</span><span class="subline">Dos cambios de precio para la misma prenda</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Python · FastAPI · SQLite</div>
+        <p>Enfrenté dos cambios de precio sobre la misma versión de una prenda. En los 20 cruces, el servidor guardó un cambio y devolvió el otro para revisión. Así evité que la segunda edición borrara la primera.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/catalogo-por-lotes/" aria-label="Revisar los precios · Catálogo por lotes">Revisar los precios <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/catalogo-por-lotes" aria-label="Código · Catálogo por lotes">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/catalogo-por-lotes/doble/">Caja 2D <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="catalogo-por-lotes" aria-label="Copiar enlace de Catálogo por lotes" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="ai data teaching" id="buzon-de-prueba">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/05.webp" width="896" height="578" loading="lazy" alt="Interfaz de Bandeja de entrada"></span>
+        <span class="line-copy"><span class="project-title">Bandeja de entrada</span><span class="subline">La carpeta acertaba demasiado</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Python · JavaScript · Jupyter</div>
+        <p>Diez aciertos en diez correos me hicieron desconfiar. El clasificador conocía la carpeta de destino antes de decidir adónde enviarlos. Al quitar esa pista quedaron cinco aciertos.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/buzon-de-prueba/?lang=es" aria-label="Ver la bandeja · Bandeja de entrada">Ver la bandeja <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/buzon-de-prueba" aria-label="Código · Bandeja de entrada">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/buzon-de-prueba/blob/main/lesson.ipynb" lang="en">Notebook <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="buzon-de-prueba" aria-label="Copiar enlace de Bandeja de entrada" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="data ai teaching" id="cierre-explicable">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/06.webp" width="896" height="578" loading="lazy" alt="Interfaz de Cierre explicable"></span>
+        <span class="line-copy"><span class="project-title">Cierre explicable</span><span class="subline">Bajó el saldo y subió el atraso</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">SQL · Python · XLSX</div>
+        <p>Del 30 de noviembre al 7 de diciembre el saldo bajó $11,184.53 MXN y lo vencido subió $1,500. Reconstruí los dos cortes con lo que se sabía en cada fecha.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/cierre-explicable/" aria-label="Comparar cierres · Cierre explicable">Comparar cierres <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/cierre-explicable" aria-label="Código · Cierre explicable">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="cierre-explicable" aria-label="Copiar enlace de Cierre explicable" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="operations data teaching" id="lista-al-cierre">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/07.webp" width="896" height="578" loading="lazy" alt="Interfaz de Lista al cierre"></span>
+        <span class="line-copy"><span class="project-title">Lista al cierre</span><span class="subline">Dos conexiones, quince minutos repetidos</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · SQL · Python</div>
+        <p>Dos registros de 45 y 38 minutos se cruzan durante quince. Al unir los intervalos quedan 68 minutos de asistencia al minuto 95, aunque las conexiones sumen 83.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/lista-al-cierre/" aria-label="Ver asistencia · Lista al cierre">Ver asistencia <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/lista-al-cierre" aria-label="Código · Lista al cierre">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/lista-al-cierre/#workshop">Taller de 90 min <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/lista-al-cierre/modulo/">Diez sesiones <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="lista-al-cierre" aria-label="Copiar enlace de Lista al cierre" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="operations software data" id="relevo-de-alertas">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/08.webp" width="896" height="578" loading="lazy" alt="Interfaz de Relevo de alertas"></span>
+        <span class="line-copy"><span class="project-title">Relevo de alertas</span><span class="subline">El último aviso puede ser el más antiguo</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · Python</div>
+        <p>En 15,360 secuencias, elegir la última llegada habría cerrado 3,072 incidentes aún abiertos. Ordené las lecturas por el momento en que ocurrieron antes de entregar el turno.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/relevo-de-alertas/" aria-label="Reconstruir el turno · Relevo de alertas">Reconstruir el turno <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/relevo-de-alertas" aria-label="Código · Relevo de alertas">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="relevo-de-alertas" aria-label="Copiar enlace de Relevo de alertas" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="data operations" id="rutas-con-horario">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/09.webp" width="896" height="578" loading="lazy" alt="Interfaz de Rutas con horario"></span>
+        <span class="line-copy"><span class="project-title">Rutas con horario</span><span class="subline">Seis paradas y tres rutas posibles</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · Python</div>
+        <p>Enumeré los 720 recorridos de seis paradas. Solo tres cumplen la carga y los horarios. Dos regresan a las 11:42, incluso después de recoger los envases vacíos.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/rutas-con-horario/" aria-label="Comparar rutas · Rutas con horario">Comparar rutas <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/rutas-con-horario" aria-label="Código · Rutas con horario">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="rutas-con-horario" aria-label="Copiar enlace de Rutas con horario" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="ai operations sales" id="partes-con-evidencia">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/10.webp" width="896" height="578" loading="lazy" alt="Interfaz de Partes con evidencia"></span>
+        <span class="line-copy"><span class="project-title">Partes con evidencia</span><span class="subline">De 39 solicitudes, ocho listas para cotizar</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Node.js · Python</div>
+        <p>Revisé 45 partidas en 39 solicitudes. La IA leyó bien 38 solicitudes completas. Al cruzar claves, cantidades, precios y existencias, solo ocho tenían todo lo necesario para redactar la cotización.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/partes-con-evidencia/" aria-label="Ver existencias · Partes con evidencia">Ver existencias <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/partes-con-evidencia" aria-label="Código · Partes con evidencia">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/partes-con-evidencia/valor/">Costo de automatizar <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="partes-con-evidencia" aria-label="Copiar enlace de Partes con evidencia" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="ai data" id="respuestas-con-fuente">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/11.webp" width="896" height="578" loading="lazy" alt="Interfaz de Respuestas con fuente"></span>
+        <span class="line-copy"><span class="project-title">Respuestas con fuente</span><span class="subline">Una pregunta se quedaba sin contestar</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">BM25 · JavaScript</div>
+        <p>En 130 consultas que necesitaban dos artículos del manual, 14 respuestas quedaban a medias. Al comprobar cada pregunta por separado, detecté las 14 y mandé una consulta de más a revisión.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/respuestas-con-fuente/" aria-label="Consultar el manual · Respuestas con fuente">Consultar el manual <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/respuestas-con-fuente" aria-label="Código · Respuestas con fuente">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="respuestas-con-fuente" aria-label="Copiar enlace de Respuestas con fuente" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="data ai" id="padron-sin-duplicados">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/12.webp" width="896" height="578" loading="lazy" alt="Interfaz de Padrón de contactos"></span>
+        <span class="line-copy"><span class="project-title">Padrón de contactos</span><span class="subline">Un número de teléfono puede ser de dos personas</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · Python</div>
+        <p>En un directorio de 53 fichas recuperé 28 de 29 pares vinculados. Entre las propuestas había 14 coincidencias falsas. Dejé cada unión reversible para que se pueda revisar sin perder los registros de origen.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/padron-sin-duplicados/" aria-label="Revisar coincidencias · Padrón de contactos">Revisar coincidencias <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/padron-sin-duplicados" aria-label="Código · Padrón de contactos">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="padron-sin-duplicados" aria-label="Copiar enlace de Padrón de contactos" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="software operations data" id="cruce-de-compras">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/13.webp" width="896" height="578" loading="lazy" alt="Interfaz de Cruce de compras"></span>
+        <span class="line-copy"><span class="project-title">Cruce de compras</span><span class="subline">Quedaban 20 paquetes para una factura de 40</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">React · SQLite · HTTP</div>
+        <p>Llegaron 80 paquetes y ya se asignaron 60. A la factura por otros 40 le faltan 20 por recibir. Vinculé cada importe con la orden y las entradas de almacén que lo respaldan.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/cruce-de-compras/" aria-label="Cruzar la factura · Cruce de compras">Cruzar la factura <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/cruce-de-compras" aria-label="Código · Cruce de compras">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="cruce-de-compras" aria-label="Copiar enlace de Cruce de compras" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="teaching software" id="la-caja-de-fruta">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/14.webp" width="896" height="578" loading="lazy" alt="Interfaz de La caja de fruta"></span>
+        <span class="line-copy"><span class="project-title">La caja de fruta</span><span class="subline">«Dos limones… perdón, mejor tres»</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">SVG · JavaScript · Español</div>
+        <p>Escribí seis diálogos de mercado y dibujé las frutas. Crucé cada pedido con 64 cajas posibles y comprobé qué cantidad queda después de una corrección.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/la-caja-de-fruta/" aria-label="Armar la caja · La caja de fruta">Armar la caja <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/la-caja-de-fruta" aria-label="Código · La caja de fruta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/la-caja-de-fruta/qa/?lang=es" lang="es">Revisión del diálogo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="la-caja-de-fruta" aria-label="Copiar enlace de La caja de fruta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="software operations" id="avisos-con-permiso">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/15.webp" width="896" height="578" loading="lazy" alt="Interfaz de Avisos con permiso"></span>
+        <span class="line-copy"><span class="project-title">Avisos con permiso</span><span class="subline">Un permiso puede cambiar después de aprobar</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Python · SQLite · HTTP</div>
+        <p>De 305 solicitudes, la cola local reconoció 25 repeticiones y canceló diez avisos tras el retiro del permiso. El historial conserva cada estado.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/avisos-con-permiso/" aria-label="Consultar avisos · Avisos con permiso">Consultar avisos <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/avisos-con-permiso" aria-label="Código · Avisos con permiso">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="avisos-con-permiso" aria-label="Copiar enlace de Avisos con permiso" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="software ai data" id="pruebas-de-extraccion">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/16.webp" width="896" height="578" loading="lazy" alt="Interfaz de Lectura de pedidos"></span>
+        <span class="line-copy"><span class="project-title">Lectura de pedidos</span><span class="subline">El pedido cambió de dieciséis cajas a catorce</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">TypeScript · Node.js</div>
+        <p>Revisé 216 campos en 72 notas de pedido. En 79 correspondía dejar el dato vacío. Guardé la frase original para distinguir la primera cantidad de la corrección final.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/pruebas-de-extraccion/" aria-label="Leer la nota · EN · Lectura de pedidos">Leer la nota · EN <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/pruebas-de-extraccion" aria-label="Código · Lectura de pedidos">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="pruebas-de-extraccion" aria-label="Copiar enlace de Lectura de pedidos" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="operations software teaching" id="pedido-a-taller">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/17.webp" width="896" height="578" loading="lazy" alt="Interfaz de Pedido a taller"></span>
+        <span class="line-copy"><span class="project-title">Pedido a taller</span><span class="subline">Dos jugadores con el mismo dorsal</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Node.js · HTTP · SQLite</div>
+        <p>En una orden de 18 uniformes, una talla quedó en blanco y dos prendas compartían el dorsal 04. La ficha de corte se desbloquea al corregir la talla y resolver el número repetido.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/pedido-a-taller/" aria-label="Revisar la orden · Pedido a taller">Revisar la orden <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/pedido-a-taller" aria-label="Código · Pedido a taller">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="pedido-a-taller" aria-label="Copiar enlace de Pedido a taller" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="sales data software" id="guia-de-tallas">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/18.webp" width="896" height="578" loading="lazy" alt="Interfaz de Guía de tallas"></span>
+        <span class="line-copy"><span class="project-title">Guía de tallas</span><span class="subline">La misma medida en centímetros y pulgadas</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">HTML · JavaScript · Python</div>
+        <p>Crucé 19,683 combinaciones de medidas y 1,651 conversiones entre centímetros y pulgadas. Si la cintura pide una talla y la cadera otra, la guía deja ver las dos.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/guia-de-tallas/" aria-label="Consultar una talla · Guía de tallas">Consultar una talla <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/guia-de-tallas" aria-label="Código · Guía de tallas">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/guia-de-tallas/medicion/" lang="es">Comparar visitas <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="guia-de-tallas" aria-label="Copiar enlace de Guía de tallas" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="teaching data" id="fisica-en-ruta">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/19.webp" width="896" height="578" loading="lazy" alt="Interfaz de Física en ruta"></span>
+        <span class="line-copy"><span class="project-title">Física en ruta</span><span class="subline">La misma línea cambia de destino</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">Python · p5.js · SVG</div>
+        <p>Diseñé una lámpara para enseñar coordenadas. Al girarla 90° y duplicar su alcance, el foco llega a (240, 200). Recorrí las 11,934 combinaciones del panel.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/fisica-en-ruta/turn/?lang=es" aria-label="Mover la luz · Física en ruta">Mover la luz <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/fisica-en-ruta" aria-label="Código · Física en ruta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://erickhdez616.github.io/fisica-en-ruta/" lang="es">Movimiento <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="fisica-en-ruta" aria-label="Copiar enlace de Física en ruta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details>
+<details data-tags="teaching data" id="otra-pregunta">
+      <summary>
+        <span class="project-visual"><img class="screen" src="./vistas/20.webp" width="896" height="578" loading="lazy" alt="Interfaz de Otra pregunta"></span>
+        <span class="line-copy"><span class="project-title">Otra pregunta</span><span class="subline">Dos maneras de resolver el empate</span></span>
+        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      </summary>
+      <div class="detail">
+        <div class="capt">JavaScript · Python</div>
+        <p>Una regla sencilla empató con mi método adaptativo. En ambos casos, la siguiente figura dejó una sola fórmula posible en 422 de 438 problemas de mosaicos.</p>
+        <div class="actions">
+          <a class="bright" href="https://erickhdez616.github.io/otra-pregunta/" aria-label="Comparar mosaicos · Otra pregunta">Comparar mosaicos <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <a href="https://github.com/ErickHdez616/otra-pregunta" aria-label="Código · Otra pregunta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+          <button type="button" class="copy" data-copy="otra-pregunta" aria-label="Copiar enlace de Otra pregunta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
+        </div>
+      </div>
+    </details></div>
+    <div id="copied" role="status"></div>
+  </section>
   <section class="bound block cases" id="casos" aria-labelledby="cases-title">
     <div class="section-title">
-      <div><div class="eyebrow">01 <span></span> Casos interactivos</div>
-      <h2 id="cases-title">Dos decisiones<br>de todos los días.</h2></div>
-      <p>Cambia un dato y revisa el resultado. Los ejemplos son ficticios y se ejecutan en tu navegador.</p>
+      <div>
+      <h2 id="cases-title">Dos decisiones</h2></div>
+      <p>Una tarjeta más cambia el proveedor. Una palabra en la nota cambia si se puede responder.</p>
     </div>
     <div class="featured">
       <article id="compra">
-        <div class="eyebrow"><svg aria-hidden="true" class="icon boxes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M6.7 4.7l10.1 4.9v4"/></svg> Compras · A001</div>
-        <h3>¿Qué paquete<br>requiere menos dinero?</h3>
-        <p>N vende 12 tarjetas a $8 cada una. S vende 5 a $10 cada una y cobra $5 por envío. Los paquetes son indivisibles.</p>
+        <div class="eyebrow"><svg aria-hidden="true" class="icon boxes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M6.7 4.7l10.1 4.9v4"/></svg> Compras</div>
+        <h3>Una tarjeta cambia<br>la compra.</h3>
+        <p>El paquete N trae 12 tarjetas por $96. El S trae 5 por $50 más $5 de envío por pedido. Para seis tarjetas, dos paquetes S cuestan $105. Uno de N cuesta $96.</p>
         <div class="interactive">
           <div class="quantity">
             <span>Tarjetas que faltan</span>
@@ -83,14 +422,14 @@
           <output id="choice" aria-live="polite">S cubre las 5 tarjetas por $55 MXN, sin sobrantes.</output>
         </div>
         <div class="actions">
-    <a class="bright" href="https://erickhdez616.github.io/anaquel-claro/" aria-label="Demo completa · Anaquel claro">Demo completa <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+    <a class="bright" href="https://erickhdez616.github.io/anaquel-claro/" aria-label="Ver el inventario · Anaquel claro">Ver el inventario <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
     <a href="https://erickhdez616.github.io/anaquel-claro/#workshop" aria-label="Taller · Anaquel claro">Taller · 30 min <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
   </div>
       </article>
       <article id="permiso">
-        <div class="eyebrow"><svg aria-hidden="true" class="icon sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-7C5 15 3 11 3 6c5 0 9 3 9 9Zm0-3C12 5 16 2 22 2c0 6-4 10-10 10Z"/></svg> Ventas · F26</div>
-        <h3>¿Cuándo preparo<br>una respuesta?</h3>
-        <p>Un restaurante sirve microverdes. Prueba qué cambia cuando pide una ficha de producto o retira su solicitud.</p>
+        <div class="eyebrow"><svg aria-hidden="true" class="icon sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-7C5 15 3 11 3 6c5 0 9 3 9 9Zm0-3C12 5 16 2 22 2c0 6-4 10-10 10Z"/></svg> Ventas</div>
+        <h3>El menú y<br>el permiso.</h3>
+        <p>Que una cocina sirva microverdes me da una pista. Para preparar una respuesta necesito que alguien haya pedido la ficha de producto.</p>
         <div class="interactive">
           <div class="toggle" role="group" aria-label="Estado de solicitud"><button type="button" disabled data-action="menu" aria-pressed="true">Solo menú</button><button type="button" disabled data-action="asked" aria-pressed="false">Solicitud</button><button type="button" disabled data-action="out" aria-pressed="false">Baja</button></div>
           <div class="receipt"><span class="stamp"><svg aria-hidden="true" class="icon sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-7C5 15 3 11 3 6c5 0 9 3 9 9Zm0-3C12 5 16 2 22 2c0 6-4 10-10 10Z"/></svg></span>
@@ -99,372 +438,12 @@
           <output id="consent" aria-live="polite">Solo hay una mención. Sin solicitud, el borrador queda bloqueado.</output>
         </div>
         <div class="actions">
-    <a class="bright" href="https://erickhdez616.github.io/mesa-de-prospectos/" aria-label="Demo completa · Mesa de prospectos">Demo completa <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
+    <a class="bright" href="https://erickhdez616.github.io/mesa-de-prospectos/" aria-label="Ver la carta · Mesa de prospectos">Ver la carta <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
     <a href="https://erickhdez616.github.io/mesa-de-prospectos/#workshop" aria-label="Taller · Mesa de prospectos">Taller · 25 min <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
   </div>
       </article>
     </div>
-    <noscript>Activa JavaScript para cambiar los ejemplos. Puedes leer los proyectos y abrir el código sin activarlo.</noscript>
-  </section>
-  <section class="bound block library" id="proyectos" aria-labelledby="index-title">
-    <div class="section-title">
-      <div><div class="eyebrow">02 <span></span> Índice de trabajo</div>
-      <h2 id="index-title">Proyectos<sup>20</sup></h2></div>
-      <p>Abre cada proyecto para ver qué medí, repetir una prueba o leer el código. Usé datos sintéticos y, para el estudio de ventas por canal, estadísticas públicas.</p>
-    </div>
-    <div class="toolbar" hidden>
-      <div class="filters" role="group" aria-label="Filtrar por tema"><button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="ai" aria-pressed="false">IA</button><button type="button" data-filter="operations" aria-pressed="false">Operaciones</button><button type="button" data-filter="sales" aria-pressed="false">Ventas</button><button type="button" data-filter="data" aria-pressed="false">Datos</button><button type="button" data-filter="software" aria-pressed="false">Software</button><button type="button" data-filter="teaching" aria-pressed="false">Talleres</button></div>
-      <output id="count" aria-live="polite">20 / 20</output>
-    </div>
-    <div class="catalog"><details data-tags="operations ai teaching" id="anaquel-claro">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon boxes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M6.7 4.7l10.1 4.9v4"/></svg></span>
-        <span class="line-copy"><span class="project-title">Anaquel claro</span><span class="subline">¿Conviene el paquete más barato por pieza?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">01  /  Node.js · CSV</div>
-        <p>Comparé 2,496 ofertas para 1,248 artículos. Con $18,000 MXN, el ejercicio propone 88 compras y aparta 419 por presupuesto. Los datos dudosos pasan a revisión.</p>
-        <p class="tip">Cambia el presupuesto y sigue la tarjeta A001.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/anaquel-claro/" aria-label="Abrir demo · Anaquel claro">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/anaquel-claro" aria-label="Código · Anaquel claro">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/anaquel-claro/handout/">Hoja práctica <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="anaquel-claro" aria-label="Copiar enlace de Anaquel claro" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="ai sales teaching" id="mesa-de-prospectos">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 22v-7C5 15 3 11 3 6c5 0 9 3 9 9Zm0-3C12 5 16 2 22 2c0 6-4 10-10 10Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Mesa de prospectos</span><span class="subline">Del menú a una solicitud verificable.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">02  /  JavaScript · Python</div>
-        <p>En un segundo lote de 24 textos, una búsqueda por palabra produjo 11 falsos positivos. Una lectura de IA con cita literal los evitó en esa muestra. Ambos métodos omitieron un caso.</p>
-        <p class="tip">Simula una baja y comprueba qué pasa con el borrador.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/mesa-de-prospectos/" aria-label="Abrir demo · Mesa de prospectos">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/mesa-de-prospectos" aria-label="Código · Mesa de prospectos">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="mesa-de-prospectos" aria-label="Copiar enlace de Mesa de prospectos" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="data sales" id="ventas-por-canal">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2a10 10 0 110 20A10 10 0 0112 2ZM2 12h20M12 2c6 5 6 15 0 20-6-5-6-15 0-20Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Ventas por canal</span><span class="subline">¿Qué cambia cuando los pedidos llegan fuera de la tienda web?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">03  /  Python · SQL · SVG</div>
-        <p>Contrasté 840 tasas públicas en 27 países y su agregado. En 2024 la brecha europea entre empresas grandes y pequeñas pasó de 14.78 a 27.10 puntos al incluir pedidos por intercambio electrónico de datos.</p>
-        <p class="tip">Elige Lituania y revisa la diferencia pendiente de 0.04 puntos.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/ventas-por-canal/" aria-label="Abrir demo · Ventas por canal">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/ventas-por-canal" aria-label="Código · Ventas por canal">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="ventas-por-canal" aria-label="Copiar enlace de Ventas por canal" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="software sales ai" id="catalogo-por-lotes">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6.6L12 2l10 4.6L12 11 2 6.6zM2 12l10 4.5L22 12M2 17.5l10 4.4 10-4.4"/></svg></span>
-        <span class="line-copy"><span class="project-title">Catálogo por lotes</span><span class="subline">Dos personas cambian el mismo precio.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">04  /  Python · FastAPI · SQLite</div>
-        <p>En 20 pares de cambios simultáneos, el servidor local aceptó uno por par y detuvo el otro. La demo reproduce 18 respuestas registradas y distingue un recibo histórico del precio vigente.</p>
-        <p class="tip">Sigue el segundo lote y localiza el conflicto.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/catalogo-por-lotes/" aria-label="Abrir demo · Catálogo por lotes">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/catalogo-por-lotes" aria-label="Código · Catálogo por lotes">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/catalogo-por-lotes/doble/">Caja 2D <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="catalogo-por-lotes" aria-label="Copiar enlace de Catálogo por lotes" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="ai data teaching" id="buzon-de-prueba">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon envelope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 5h20v14H2zM2 6l10 8 10-8M2 19l7-7M22 19l-7-7"/></svg></span>
-        <span class="line-copy"><span class="project-title">Buzón de prueba</span><span class="subline">¿Por qué bajó de diez aciertos a cinco?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">05  /  Python · JavaScript · Jupyter</div>
-        <p>Entrené dos clasificadores con 24 mensajes ficticios. Uno aprendió de una carpeta que aparece después de la decisión. Reproduje el fallo y contrasté seis métodos en otros 40 mensajes.</p>
-        <p class="tip">Cambia el momento de la predicción y observa los diez resultados.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/buzon-de-prueba/?lang=es" aria-label="Abrir demo · Buzón de prueba">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/buzon-de-prueba" aria-label="Código · Buzón de prueba">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/buzon-de-prueba/blob/main/lesson.ipynb" lang="en">Notebook <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="buzon-de-prueba" aria-label="Copiar enlace de Buzón de prueba" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="data ai teaching" id="cierre-explicable">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 3v18h20M6 16v-3m5 3V9m5 7v-5m5 5V4"/></svg></span>
-        <span class="line-copy"><span class="project-title">Cierre explicable</span><span class="subline">El saldo baja. ¿Por qué sube lo vencido?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">06  /  SQL · Python · XLSX</div>
-        <p>Reconstruí tres cierres por fecha de registro. En la primera semana entran $15,600 MXN en atraso y otros saldos vencidos bajan $14,100. Es posible explicar los $1,500 de diferencia factura por factura.</p>
-        <p class="tip">Cambia de fecha y busca el movimiento de F09.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/cierre-explicable/" aria-label="Abrir demo · Cierre explicable">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/cierre-explicable" aria-label="Código · Cierre explicable">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="cierre-explicable" aria-label="Copiar enlace de Cierre explicable" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="operations data teaching" id="lista-al-cierre">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2a10 10 0 110 20A10 10 0 0112 2ZM12 6v6l4 2M5 12h1M18 12h1M12 18v1"/></svg></span>
-        <span class="line-copy"><span class="project-title">Lista al cierre</span><span class="subline">Dos conexiones suman 83 minutos. ¿Cuántos cuentan?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">07  /  JavaScript · SQL · Python</div>
-        <p>Construí un taller con doce lugares ficticios. El tiempo en común deja 68 minutos únicos en el primer caso. Al actualizar los datos, tres lugares entran a revisión final y uno sale.</p>
-        <p class="tip">Pasa del minuto 95 al 120 y revisa B06.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/lista-al-cierre/" aria-label="Abrir demo · Lista al cierre">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/lista-al-cierre" aria-label="Código · Lista al cierre">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/lista-al-cierre/#workshop">Taller de 90 min <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/lista-al-cierre/modulo/">Diez sesiones <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="lista-al-cierre" aria-label="Copiar enlace de Lista al cierre" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="operations software data" id="relevo-de-alertas">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon transfer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h14l-5-5M17 7l-5 5M21 17H7l5-5M7 17l5 5"/></svg></span>
-        <span class="line-copy"><span class="project-title">Relevo de alertas</span><span class="subline">¿Cerrarías la alerta si la impresora ya se recuperó?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">08  /  JavaScript · Python</div>
-        <p>Comparé 15,360 escenarios simulados. Guiarse por el último mensaje recibido habría cerrado 3,072 casos aún abiertos. Reconstruí el orden de las lecturas antes de pasar el caso al turno siguiente.</p>
-        <p class="tip">A las 19:10 propón el relevo de A1 y avanza dos minutos.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/relevo-de-alertas/" aria-label="Abrir demo · Relevo de alertas">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/relevo-de-alertas" aria-label="Código · Relevo de alertas">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="relevo-de-alertas" aria-label="Copiar enlace de Relevo de alertas" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="data operations" id="rutas-con-horario">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5h11a3.5 3.5 0 110 7H6a3.5 3.5 0 100 7h11M7 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0Zm15 14a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Rutas con horario</span><span class="subline">Una ruta corta también puede llegar tarde.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">09  /  JavaScript · Python</div>
-        <p>Para seis paradas con entregas y recolecciones revisé los 720 órdenes posibles. Solo tres respetan la carga y los horarios iniciales. Dos empatan en traslado y hora de regreso.</p>
-        <p class="tip">Añade cinco minutos a la salida.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/rutas-con-horario/" aria-label="Abrir demo · Rutas con horario">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/rutas-con-horario" aria-label="Código · Rutas con horario">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="rutas-con-horario" aria-label="Copiar enlace de Rutas con horario" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="ai operations sales" id="partes-con-evidencia">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12.5 3.4l-8 4.7v8.5l7.5 4.5 7.5-4.5V8.1L12 3.4zM15.4 12.2a3.4 3.4 0 11-6.8 0 3.4 3.4 0 016.8 0Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Partes con evidencia</span><span class="subline">Una pieza, dos renglones, una sola existencia.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">10  /  Node.js · Python</div>
-        <p>Revisé 39 solicitudes de cotización y 45 partidas. La extracción asistida acertó en 38 solicitudes completas, pero solo 8 quedaron listas para un borrador tras validar código, cantidades, precio y existencias.</p>
-        <p class="tip">En X03, prueba cinco y luego siete piezas.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/partes-con-evidencia/" aria-label="Abrir demo · Partes con evidencia">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/partes-con-evidencia" aria-label="Código · Partes con evidencia">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="partes-con-evidencia" aria-label="Copiar enlace de Partes con evidencia" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="ai data" id="respuestas-con-fuente">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 5c4-1.8 7-1.3 10 .3 3-1.6 6-2.1 10-.3v14c-4-1.8-7-1.3-10 .3C9 17.7 6 17.2 2 19ZM12 5.3v14"/></svg></span>
-        <span class="line-copy"><span class="project-title">Respuestas con fuente</span><span class="subline">Una guía correcta puede estar vencida.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">11  /  BM25 · JavaScript</div>
-        <p>Al unir dos preguntas que requerían guías distintas, el sistema proponía una respuesta parcial en 14 de 130 pares. Revisar cada pregunta eliminó esas 14 en la prueba, a costa de retener un caso resoluble adicional.</p>
-        <p class="tip">Quita «Also,» en T18 y prueba de nuevo las reglas.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/respuestas-con-fuente/" aria-label="Abrir demo · Respuestas con fuente">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/respuestas-con-fuente" aria-label="Código · Respuestas con fuente">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="respuestas-con-fuente" aria-label="Copiar enlace de Respuestas con fuente" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="data ai" id="padron-sin-duplicados">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon overlap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M16 12a7 7 0 11-14 0 7 7 0 0114 0Zm6 0a7 7 0 11-14 0 7 7 0 0114 0Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Padrón sin duplicados</span><span class="subline">Compartir teléfono no prueba identidad.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">12  /  JavaScript · Python</div>
-        <p>Con 53 registros, la lista amplia recuperó 28 de 29 coincidencias conocidas y agregó 14 falsas alarmas. Permito revisar cada propuesta, deshacerla y conservar las fuentes originales.</p>
-        <p class="tip">Prueba una decisión contradictoria en un grupo de tres.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/padron-sin-duplicados/" aria-label="Abrir demo · Padrón sin duplicados">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/padron-sin-duplicados" aria-label="Código · Padrón sin duplicados">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="padron-sin-duplicados" aria-label="Copiar enlace de Padrón sin duplicados" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="software operations data" id="cruce-de-compras">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon match" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 2h12l4 4v16H4zM15 2v5h5M8 13l3 3 5-6"/></svg></span>
-        <span class="line-copy"><span class="project-title">Cruce de compras</span><span class="subline">La factura alcanza el pedido, pero falta mercancía.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">13  /  React · SQLite · HTTP</div>
-        <p>La orden admite 120 paquetes, solo llegaron 80 y ya se asignaron 60. Construí una mesa para revisar las entregas parciales antes de liberar otras 40 unidades.</p>
-        <p class="tip">Recibe 19 paquetes y luego prueba con 20.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/cruce-de-compras/" aria-label="Abrir demo · Cruce de compras">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/cruce-de-compras" aria-label="Código · Cruce de compras">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="cruce-de-compras" aria-label="Copiar enlace de Cruce de compras" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="teaching software" id="la-caja-de-fruta">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon pear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 7c-4 0-3 4-5.6 6.4C2.6 17 5.7 22 12 22s9.4-5 5.6-8.6C15 11 16 7 12 7ZM12 7q0-3-3-5M12 6q2-5 7-4-2 5-7 4Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">La caja de fruta</span><span class="subline">¿Qué pidió después de corregirse?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">14  /  SVG · JavaScript · Español</div>
-        <p>Diseñé seis diálogos para practicar español en un puesto de fruta. Probé las 64 combinaciones de caja en cada diálogo y documenté cuatro errores intencionales de localización.</p>
-        <p class="tip">En el cuarto pedido, decide si dos y tres se suman.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/la-caja-de-fruta/" aria-label="Abrir demo · La caja de fruta">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/la-caja-de-fruta" aria-label="Código · La caja de fruta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/la-caja-de-fruta/qa/" lang="en">QA lab <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="la-caja-de-fruta" aria-label="Copiar enlace de La caja de fruta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="software operations" id="avisos-con-permiso">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 17c4-3 0-12 8-12s4 9 8 12H4ZM10 20a2.4 2.4 0 004 0M12 5V2"/></svg></span>
-        <span class="line-copy"><span class="project-title">Avisos con permiso</span><span class="subline">Un aviso aprobado todavía se puede cancelar.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">15  /  Python · SQLite · HTTP</div>
-        <p>Envié 305 peticiones de eventos a una API local. Detectó 25 repeticiones y respetó 10 bajas posteriores a la aprobación. Cero mensajes externos.</p>
-        <p class="tip">Busca un aviso cancelado y reconstruye su historial.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/avisos-con-permiso/" aria-label="Abrir demo · Avisos con permiso">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/avisos-con-permiso" aria-label="Código · Avisos con permiso">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="avisos-con-permiso" aria-label="Copiar enlace de Avisos con permiso" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="software ai data" id="pruebas-de-extraccion">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon brackets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5l-5 7 5 7m10-14 5 7-5 7M14 3l-4 18"/></svg></span>
-        <span class="line-copy"><span class="project-title">Pruebas de extracción</span><span class="subline">¿Dónde aparece el dato que sugirió la IA?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">16  /  TypeScript · Node.js</div>
-        <p>En 72 notas de pedido evalué 216 campos, incluidas 79 ausencias. También introduje 216 afirmaciones falsas de una en una para probar el verificador. Una cita requiere comprobar su significado.</p>
-        <p class="tip">Compara una lectura literal con una corrección del pedido.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/pruebas-de-extraccion/" aria-label="Abrir demo · EN · Pruebas de extracción">Abrir demo · EN <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/pruebas-de-extraccion" aria-label="Código · Pruebas de extracción">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="pruebas-de-extraccion" aria-label="Copiar enlace de Pruebas de extracción" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="operations software teaching" id="pedido-a-taller">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon jersey" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3a4 4 0 008 0l6 4-3 5-2-1v10H7V11l-2 1-3-5z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Pedido a taller</span><span class="subline">Una corrección exige revisar la versión.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">17  /  Node.js · HTTP · SQLite</div>
-        <p>Una orden de 18 uniformes esconde dorsales repetidos. En la prueba con dos ediciones concurrentes, una se guardó y la segunda recibió un conflicto de versión. También incluí mínimos para empaques.</p>
-        <p class="tip">Cambia una talla después de la aprobación.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/pedido-a-taller/" aria-label="Abrir demo · Pedido a taller">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/pedido-a-taller" aria-label="Código · Pedido a taller">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="pedido-a-taller" aria-label="Copiar enlace de Pedido a taller" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="sales data software" id="guia-de-tallas">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 15L15 3l6 6L9 21zM6 12l3 3m0-6 2 2m1-5 3 3"/></svg></span>
-        <span class="line-copy"><span class="project-title">Guía de tallas</span><span class="subline">¿Qué talla corresponde justo en el límite?</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">18  /  HTML · JavaScript · Python</div>
-        <p>Probé 19,683 combinaciones de medidas y 1,651 conversiones. En un segundo ejercicio ficticio, la versión con más finalizaciones cambia al igualar la mezcla de visitas de celular y escritorio.</p>
-        <p class="tip">Alterna las unidades y conserva la medida.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/guia-de-tallas/" aria-label="Abrir demo · Guía de tallas">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/guia-de-tallas" aria-label="Código · Guía de tallas">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/guia-de-tallas/medicion/" lang="es">Comparar visitas <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="guia-de-tallas" aria-label="Copiar enlace de Guía de tallas" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="teaching data" id="fisica-en-ruta">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 12h4l3-9 5 18 4-9h4"/></svg></span>
-        <span class="line-copy"><span class="project-title">Física en ruta</span><span class="subline">Una predicción falla cuando el carrito regresa.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">19  /  Python · p5.js · SVG</div>
-        <p>Diseñé actividades de física y programación. Una compara las predicciones de un modelo con el regreso del carrito. Otra verifica en p5.js dónde termina el giro de una lámpara en 11,934 configuraciones.</p>
-        <p class="tip">Quita la pausa y compara la rapidez media.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/fisica-en-ruta/" aria-label="Abrir demo · Física en ruta">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/fisica-en-ruta" aria-label="Código · Física en ruta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://erickhdez616.github.io/fisica-en-ruta/turn/" lang="en">p5.js lesson <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="fisica-en-ruta" aria-label="Copiar enlace de Física en ruta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details>
-<details data-tags="teaching data" id="otra-pregunta">
-      <summary>
-        <span class="mini-icon"><svg aria-hidden="true" class="icon mosaic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h7v7H3zM14 14h7v7h-7zM14 3v7h7a7 7 0 00-7-7ZM3 14h7v7a7 7 0 01-7-7Z"/></svg></span>
-        <span class="line-copy"><span class="project-title">Otra pregunta</span><span class="subline">Cuatro fórmulas pueden dar siete.</span></span>
-        <span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-      </summary>
-      <div class="detail">
-        <div class="capt">20  /  JavaScript · Python</div>
-        <p>Preparé doce ejercicios para comparar cómo se cuenta un mosaico. Dos formas de elegir la segunda pregunta dejaron una sola fórmula en 422 de 438 casos simulados que admitían otra prueba.</p>
-        <p class="tip">Con dos franjas, prueba 14 y luego 10.</p>
-        <div class="actions">
-          <a class="bright" href="https://erickhdez616.github.io/otra-pregunta/" aria-label="Abrir demo · Otra pregunta">Abrir demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <a href="https://github.com/ErickHdez616/otra-pregunta" aria-label="Código · Otra pregunta">Código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
-          <button type="button" class="copy" data-copy="otra-pregunta" aria-label="Copiar enlace de Otra pregunta" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>
-        </div>
-      </div>
-    </details></div>
-    <div id="copied" role="status"></div>
+    <noscript>Los controles requieren JavaScript. El catálogo y sus enlaces siguen disponibles.</noscript>
   </section>
   <section class="bound block about" id="perfil" aria-labelledby="about-title">
     <div class="portrait">
@@ -472,11 +451,10 @@
       <span><svg aria-hidden="true" class="icon pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 10a7 7 0 1114 0c0 5-7 12-7 12S5 15 5 10ZM14 10a2 2 0 11-4 0 2 2 0 014 0Z"/></svg> México</span>
     </div>
     <div class="story">
-      <div class="eyebrow">03 <span></span> Sobre mí</div>
       <h2 id="about-title">Soy Erick.</h2>
-      <p>Estudié Ingeniería en Computación. Mi trabajo con IA generativa empezó con preguntas muy concretas. ¿De dónde salió una cifra? ¿Qué cambió entre dos versiones de un reporte?</p>
-      <p>Llevo dos años aplicando IA a problemas reales. He trabajado en la consolidación de reportes de varios autores y en herramientas internas de consulta. Aquí recreo problemas cotidianos con ejemplos propios y apoyo de IA.</p>
-      <p>Empiezo con una regla sencilla, comparo su resultado con otra solución y pruebo cómo falla. Por eso cada proyecto incluye un caso que puedes poner a prueba.</p>
+      <p>Estudié Ingeniería en Computación. Llevo dos años trabajando con IA generativa. Una de mis primeras tareas fue reunir en un mismo reporte lo que varias personas escribían por separado.</p>
+      <p>Quería poder volver de cada cifra al párrafo que la explicaba. De ahí viene mi costumbre de dejar el dato original al lado de la respuesta.</p>
+      <p>En mis proyectos personales uso IA para programar y revisar el código. También disfruto enseñar. La lámpara de Física en ruta nació de una pregunta que se puede resolver con un dibujo.</p>
       <div class="hero-actions">
         <a class="primary" href="https://github.com/ErickHdez616">Ver mi código <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19L19 5M5.5 5H19v13.5"/></svg></a>
         <button type="button" class="secondary" data-copy="inicio" hidden>Copiar enlace <svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 9h9a2 2 0 012 2v8a2 2 0 01-2 2h-9a2 2 0 01-2-2v-8a2 2 0 012-2ZM15 6V5a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2h.5"/></svg></button>

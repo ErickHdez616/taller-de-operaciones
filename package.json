@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Bilingual, static work index with two small experiments and an interactive metal sculpture.",
+  "description": "Twenty engineering projects and an interactive parametric portrait in WebGL 2.",
   "scripts": {
     "build": "node build.mjs",
     "test": "node --test"

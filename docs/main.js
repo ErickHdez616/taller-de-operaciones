@@ -35,6 +35,12 @@ const requestButtons=list('[data-action]')
 function preference(value){
   const state=menu(value)
   $('.receipt').dataset.state=value
+  const quotes={
+    menu:t('“Las tortitas llevan un puñado de microverdes.”','“We serve corn cakes with a handful of microgreens.”'),
+    asked:t('“¿Me compartes la ficha de los microverdes?”','“Could you send me the product sheet for the microgreens?”'),
+    out:t('“Prefiero que ya no me manden información.”','“Please stop sending me information.”')
+  }
+  $('.receipt p').textContent=quotes[value]
   for(const button of requestButtons)button.setAttribute('aria-pressed',String(button.dataset.action===value))
   if(state.blocked){
     $('#consent').textContent=t('Solicitud retirada. Se descarta cualquier borrador y se excluye la cuenta.','Request withdrawn. Drop any draft and exclude the account.')
@@ -60,6 +66,11 @@ function filter(key){
   }
   for(const button of toggle) button.setAttribute('aria-pressed',String(button.dataset.filter===key))
   $('#count').textContent=n+' / '+cards.length
+}
+const view=$('#view-mode')
+view.onclick=()=>{
+  const compact=$('#collection').classList.toggle('compact')
+  view.textContent=compact?t('Vista de galería','Gallery view'):t('Vista de lista','List view')
 }
 $('.toolbar').hidden=false
 for(const button of toggle){
@@ -93,24 +104,39 @@ for(const item of cards){
 }
 window.addEventListener('hashchange',revealHash)
 revealHash()
-let clear
+let clear,copySequence=0
+function dismissNotice(){
+  copySequence++
+  clearTimeout(clear)
+  $('#copied').textContent=''
+}
+document.addEventListener('click',event=>{
+  if(!event.target.closest('[data-copy]')) dismissNotice()
+},true)
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'||event.key==='Tab')dismissNotice()
+})
+window.addEventListener('hashchange',dismissNotice)
 if(navigator.clipboard?.writeText){
   for(const button of list('[data-copy]')){
     button.hidden=false
     button.onclick=async ()=>{
+      const request=++copySequence
       const link=new URL(location.href)
       link.hash=button.dataset.copy==='inicio'?'':button.dataset.copy
       link.search=''
       try{
         await navigator.clipboard.writeText(link.href)
+        if(request!==copySequence)return
         $('#copied').textContent=t('Enlace copiado','Link copied')
       }catch{
-        $('#copied').textContent=t('Usa la barra de direcciones para copiar el enlace.','Use the address bar to copy the link.')
+        if(request!==copySequence)return
+        $('#copied').textContent=t('Puedes copiar el enlace de la barra de direcciones.','Use the address bar to copy the link.')
         history.replaceState(null,'',link.href)
         updateLinks(button.dataset.copy)
       }
       clearTimeout(clear)
-      clear=setTimeout(()=>{$('#copied').textContent=''},2900)
+      clear=setTimeout(dismissNotice,1950)
     }
   }
 }

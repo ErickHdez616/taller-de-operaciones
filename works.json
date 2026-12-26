@@ -9,16 +9,16 @@
       "Stockroom"
     ],
     [
-      "¿Conviene el paquete más barato por pieza?",
-      "Should you buy at the lowest unit price?"
+      "Una tarjeta más cambia la compra",
+      "One extra card changes the order"
     ],
     [
-      "Comparé 2,496 ofertas para 1,248 artículos. Con $18,000 MXN, el ejercicio propone 88 compras y aparta 419 por presupuesto. Los datos dudosos pasan a revisión.",
-      "I compared 2,496 quotes across 1,248 items. An MXN 18,000 cap leaves room for 88 proposed lines and defers 419. Uncertain terms go to review."
+      "Construí un comparador para 1,248 artículos. De 2,496 ofertas, el presupuesto de $18,000 MXN da para 88 compras. El flete y los paquetes completos cambian cuál conviene.",
+      "I built a purchasing tool for 1,248 items with two quotes apiece. The MXN 18,000 budget covers 88 orders. Delivery fees and pack sizes can flip the choice."
     ],
     [
-      "Cambia el presupuesto y sigue la tarjeta A001.",
-      "Change the cap and follow card A001."
+      "Planear la compra",
+      "Plan a purchase"
     ],
     "?lang=en"
   ],
@@ -32,18 +32,19 @@
       "Menu research"
     ],
     [
-      "Del menú a una solicitud verificable.",
-      "From a menu mention to a verified request."
+      "Un ingrediente en el menú no es un pedido",
+      "A menu mention is only a clue"
     ],
     [
-      "En un segundo lote de 24 textos, una búsqueda por palabra produjo 11 falsos positivos. Una lectura de IA con cita literal los evitó en esa muestra. Ambos métodos omitieron un caso.",
-      "On a separate set of 24 texts, keyword search flagged 11 false positives. AI with a literal quote check avoided those false positives in this sample. Both methods missed one case."
+      "Busqué microverdes en 24 textos. La búsqueda literal marcó once que no correspondían. Al pedirle a la IA la frase exacta del plato, descarté esos once y conservé ocho de las nueve menciones pertinentes.",
+      "I searched 24 texts for microgreens. Keyword search turned up eleven false leads. Asking for the exact phrase from the dish description ruled out all eleven while keeping eight of nine relevant matches."
     ],
     [
-      "Simula una baja y comprueba qué pasa con el borrador.",
-      "Simulate a withdrawal and watch the draft disappear."
+      "Leer las citas",
+      "Inspect the quotes"
     ],
-    "?lang=en"
+    "?lang=en#challenge",
+    "#challenge"
   ],
   [
     "ventas-por-canal",
@@ -55,16 +56,16 @@
       "Orders by channel"
     ],
     [
-      "¿Qué cambia cuando los pedidos llegan fuera de la tienda web?",
-      "What changes when businesses take orders beyond the web?"
+      "La brecha depende de lo que se cuente",
+      "The channel changes the gap"
     ],
     [
-      "Contrasté 840 tasas públicas en 27 países y su agregado. En 2024 la brecha europea entre empresas grandes y pequeñas pasó de 14.78 a 27.10 puntos al incluir pedidos por intercambio electrónico de datos.",
-      "I checked 840 public rates covering 27 countries and their aggregate. For 2024 orders, including electronic data interchange increased the EU gap between large and small firms from 14.78 to 27.10 percentage points."
+      "Comparé 840 tasas de 27 países y su agregado. En 2024, la distancia entre empresas grandes y pequeñas fue de 14.78 puntos porcentuales para los pedidos web y de 27.10 al incluir el intercambio electrónico de datos.",
+      "I checked 840 rates for 27 countries and their aggregate. In 2024, the gap between large and small firms was 14.78 percentage points for web orders and 27.10 including electronic data interchange."
     ],
     [
-      "Elige Lituania y revisa la diferencia pendiente de 0.04 puntos.",
-      "Select Lithuania and examine an unresolved 0.04-point difference."
+      "Ver la serie",
+      "Read the series"
     ],
     "?lang=en"
   ],
@@ -78,16 +79,16 @@
       "Price batches"
     ],
     [
-      "Dos personas cambian el mismo precio.",
-      "Two reviewers change the same price."
+      "Dos cambios de precio para la misma prenda",
+      "Two price changes on one item"
     ],
     [
-      "En 20 pares de cambios simultáneos, el servidor local aceptó uno por par y detuvo el otro. La demo reproduce 18 respuestas registradas y distingue un recibo histórico del precio vigente.",
-      "Across 20 pairs of competing edits, my local server accepted one per pair and blocked the other. This demo replays 18 recorded responses and separates an old receipt from a live price."
+      "Enfrenté dos cambios de precio sobre la misma versión de una prenda. En los 20 cruces, el servidor guardó un cambio y devolvió el otro para revisión. Así evité que la segunda edición borrara la primera.",
+      "I submitted competing price edits on the same product version. In all 20 pairs the server saved one and sent the other back for review, preserving the first edit."
     ],
     [
-      "Sigue el segundo lote y localiza el conflicto.",
-      "Follow the second batch to find the conflict."
+      "Revisar los precios",
+      "Review prices"
     ],
     "?lang=en"
   ],
@@ -97,20 +98,20 @@
     "ai data teaching",
     "Python · JavaScript · Jupyter",
     [
-      "Buzón de prueba",
-      "Inbox lab"
+      "Bandeja de entrada",
+      "Inbox routing"
     ],
     [
-      "¿Por qué bajó de diez aciertos a cinco?",
-      "How did a perfect ten drop to five?"
+      "La carpeta acertaba demasiado",
+      "The folder knew too much"
     ],
     [
-      "Entrené dos clasificadores con 24 mensajes ficticios. Uno aprendió de una carpeta que aparece después de la decisión. Reproduje el fallo y contrasté seis métodos en otros 40 mensajes.",
-      "I trained two classifiers on 24 fictional messages. One learned from a folder added after the decision. I reproduced the failure and compared six methods on 40 fresh tickets."
+      "Diez aciertos en diez correos me hicieron desconfiar. El clasificador conocía la carpeta de destino antes de decidir adónde enviarlos. Al quitar esa pista quedaron cinco aciertos.",
+      "Ten correct predictions out of ten made me suspicious. The classifier knew which folder each message had ended up in. I took that clue away and only five predictions held up."
     ],
     [
-      "Cambia el momento de la predicción y observa los diez resultados.",
-      "Move the prediction to arrival and watch the ten scores."
+      "Ver la bandeja",
+      "Open the inbox"
     ],
     "?lang=en",
     "?lang=es"
@@ -122,19 +123,19 @@
     "SQL · Python · XLSX",
     [
       "Cierre explicable",
-      "Balance walkthrough"
+      "Receivables"
     ],
     [
-      "El saldo baja. ¿Por qué sube lo vencido?",
-      "The balance fell. Why did past due go up?"
+      "Bajó el saldo y subió el atraso",
+      "A lower balance, more overdue"
     ],
     [
-      "Reconstruí tres cierres por fecha de registro. En la primera semana entran $15,600 MXN en atraso y otros saldos vencidos bajan $14,100. Es posible explicar los $1,500 de diferencia factura por factura.",
-      "I reconstructed three cutoffs by recording date. In week one, MXN 15,600 becomes overdue while other overdue balances fall by 14,100. Trace the 1,500 change invoice by invoice."
+      "Del 30 de noviembre al 7 de diciembre el saldo bajó $11,184.53 MXN y lo vencido subió $1,500. Reconstruí los dos cortes con lo que se sabía en cada fecha.",
+      "From November 30 to December 7 the balance fell MXN 11,184.53 while overdue invoices rose MXN 1,500. I rebuilt each close using only the records available that day."
     ],
     [
-      "Cambia de fecha y busca el movimiento de F09.",
-      "Change the cutoff and look for F09."
+      "Comparar cierres",
+      "Compare closing dates"
     ],
     ""
   ],
@@ -145,19 +146,19 @@
     "JavaScript · SQL · Python",
     [
       "Lista al cierre",
-      "The closing roster"
+      "Attendance ledger"
     ],
     [
-      "Dos conexiones suman 83 minutos. ¿Cuántos cuentan?",
-      "Two calls add up to 83 minutes. How many count?"
+      "Dos conexiones, quince minutos repetidos",
+      "Fifteen minutes counted twice"
     ],
     [
-      "Construí un taller con doce lugares ficticios. El tiempo en común deja 68 minutos únicos en el primer caso. Al actualizar los datos, tres lugares entran a revisión final y uno sale.",
-      "I built a workshop with twelve fictional seats. The first two calls cover just 68 distinct minutes. A later import adds three seats to the review queue and removes one."
+      "Dos registros de 45 y 38 minutos se cruzan durante quince. Al unir los intervalos quedan 68 minutos de asistencia al minuto 95, aunque las conexiones sumen 83.",
+      "Two sessions of 45 and 38 minutes overlap by fifteen. Merging the intervals gives 68 minutes of attendance at minute 95, even though the sessions add up to 83."
     ],
     [
-      "Pasa del minuto 95 al 120 y revisa B06.",
-      "Switch from minute 95 to 120 and check B06."
+      "Ver asistencia",
+      "View attendance"
     ],
     "?lang=en"
   ],
@@ -168,19 +169,19 @@
     "JavaScript · Python",
     [
       "Relevo de alertas",
-      "Alert handoff"
+      "Shift handoff"
     ],
     [
-      "¿Cerrarías la alerta si la impresora ya se recuperó?",
-      "Would you close the alert if the printer recovered?"
+      "El último aviso puede ser el más antiguo",
+      "The newest alert can carry an old reading"
     ],
     [
-      "Comparé 15,360 escenarios simulados. Guiarse por el último mensaje recibido habría cerrado 3,072 casos aún abiertos. Reconstruí el orden de las lecturas antes de pasar el caso al turno siguiente.",
-      "I tested 15,360 scenarios. Acting on the last message received would have closed 3,072 open tickets. I reconstructed reading order before handing over the case."
+      "En 15,360 secuencias, elegir la última llegada habría cerrado 3,072 incidentes aún abiertos. Ordené las lecturas por el momento en que ocurrieron antes de entregar el turno.",
+      "Across 15,360 sequences, using arrival order would have closed 3,072 unresolved incidents. I sorted each reading by the time it was recorded before handing over the shift."
     ],
     [
-      "A las 19:10 propón el relevo de A1 y avanza dos minutos.",
-      "At 19:10 request a handoff for A1 and advance two minutes."
+      "Reconstruir el turno",
+      "Rebuild the shift"
     ],
     "?lang=en"
   ],
@@ -194,16 +195,16 @@
       "Delivery windows"
     ],
     [
-      "Una ruta corta también puede llegar tarde.",
-      "A short route can still arrive late."
+      "Seis paradas y tres rutas posibles",
+      "Six stops, three workable routes"
     ],
     [
-      "Para seis paradas con entregas y recolecciones revisé los 720 órdenes posibles. Solo tres respetan la carga y los horarios iniciales. Dos empatan en traslado y hora de regreso.",
-      "I checked all 720 orders for six deliveries with returns. Only three respect the starting capacity and time windows. Two tie on driving time and return time."
+      "Enumeré los 720 recorridos de seis paradas. Solo tres cumplen la carga y los horarios. Dos regresan a las 11:42, incluso después de recoger los envases vacíos.",
+      "I enumerated all 720 orders for six stops. Three meet the load and time limits. Two get back by 11:42, including the empty containers picked up on the way."
     ],
     [
-      "Añade cinco minutos a la salida.",
-      "Add five minutes to the departure."
+      "Comparar rutas",
+      "Compare routes"
     ],
     ""
   ],
@@ -217,16 +218,16 @@
       "Parts desk"
     ],
     [
-      "Una pieza, dos renglones, una sola existencia.",
-      "One part on two lines shares the same stock."
+      "De 39 solicitudes, ocho listas para cotizar",
+      "From 39 requests to eight quotes"
     ],
     [
-      "Revisé 39 solicitudes de cotización y 45 partidas. La extracción asistida acertó en 38 solicitudes completas, pero solo 8 quedaron listas para un borrador tras validar código, cantidades, precio y existencias.",
-      "I reviewed 39 quote requests with 45 lines. AI extracted 38 complete requests correctly. Only eight qualified for a draft once part numbers, quantities, price and stock were checked."
+      "Revisé 45 partidas en 39 solicitudes. La IA leyó bien 38 solicitudes completas. Al cruzar claves, cantidades, precios y existencias, solo ocho tenían todo lo necesario para redactar la cotización.",
+      "I reviewed 45 lines across 39 requests. AI got all the fields right in 38 requests. Only eight had enough information to draft a quote after I checked part numbers, quantities, price and stock."
     ],
     [
-      "En X03, prueba cinco y luego siete piezas.",
-      "In X03, try five parts and then seven."
+      "Ver existencias",
+      "Check stock"
     ],
     ""
   ],
@@ -237,19 +238,19 @@
     "BM25 · JavaScript",
     [
       "Respuestas con fuente",
-      "Support with evidence"
+      "Support with sources"
     ],
     [
-      "Una guía correcta puede estar vencida.",
-      "A matching guide may be out of date."
+      "Una pregunta se quedaba sin contestar",
+      "One question went unanswered"
     ],
     [
-      "Al unir dos preguntas que requerían guías distintas, el sistema proponía una respuesta parcial en 14 de 130 pares. Revisar cada pregunta eliminó esas 14 en la prueba, a costa de retener un caso resoluble adicional.",
-      "When I combined two questions needing different guides, the first fix still allowed 14 partial drafts in 130 pairs. Checking each question caught all 14 on replay and held one extra answerable pair."
+      "En 130 consultas que necesitaban dos artículos del manual, 14 respuestas quedaban a medias. Al comprobar cada pregunta por separado, detecté las 14 y mandé una consulta de más a revisión.",
+      "Of 130 requests that needed two different articles, 14 got incomplete answers. Checking each question separately caught all 14 and held one extra request for review."
     ],
     [
-      "Quita «Also,» en T18 y prueba de nuevo las reglas.",
-      "Remove “Also,” in T18 and run the local rules again."
+      "Consultar el manual",
+      "Open the manual"
     ],
     "?lang=en"
   ],
@@ -259,20 +260,20 @@
     "data ai",
     "JavaScript · Python",
     [
-      "Padrón sin duplicados",
-      "Record linkage"
+      "Padrón de contactos",
+      "Contact matching"
     ],
     [
-      "Compartir teléfono no prueba identidad.",
-      "A shared phone is weak evidence."
+      "Un número de teléfono puede ser de dos personas",
+      "Two people can share a phone"
     ],
     [
-      "Con 53 registros, la lista amplia recuperó 28 de 29 coincidencias conocidas y agregó 14 falsas alarmas. Permito revisar cada propuesta, deshacerla y conservar las fuentes originales.",
-      "With 53 records, a wide search found 28 of 29 known matches and added 14 false alarms. I made every suggestion reviewable and reversible while keeping sources intact."
+      "En un directorio de 53 fichas recuperé 28 de 29 pares vinculados. Entre las propuestas había 14 coincidencias falsas. Dejé cada unión reversible para que se pueda revisar sin perder los registros de origen.",
+      "In a directory of 53 records, I found 28 of 29 matching pairs and also flagged 14 unrelated pairs. Each link can be undone without changing either source."
     ],
     [
-      "Prueba una decisión contradictoria en un grupo de tres.",
-      "Try conflicting decisions in a group of three."
+      "Revisar coincidencias",
+      "Review matches"
     ],
     ""
   ],
@@ -283,19 +284,19 @@
     "React · SQLite · HTTP",
     [
       "Cruce de compras",
-      "Three-way match"
+      "Invoice matching"
     ],
     [
-      "La factura alcanza el pedido, pero falta mercancía.",
-      "The order fits. The shipment falls short."
+      "Quedaban 20 paquetes para una factura de 40",
+      "Twenty packs left for a forty-pack invoice"
     ],
     [
-      "La orden admite 120 paquetes, solo llegaron 80 y ya se asignaron 60. Construí una mesa para revisar las entregas parciales antes de liberar otras 40 unidades.",
-      "The order covers 120 packs. Only 80 arrived and 60 are already allocated. I built a review desk to check partial deliveries before clearing another 40."
+      "Llegaron 80 paquetes y ya se asignaron 60. A la factura por otros 40 le faltan 20 por recibir. Vinculé cada importe con la orden y las entradas de almacén que lo respaldan.",
+      "Of 80 packs received, 60 were already matched. The next invoice for 40 falls short by 20. I tied each amount to the purchase order and its delivery records."
     ],
     [
-      "Recibe 19 paquetes y luego prueba con 20.",
-      "Compare receiving 19 packages with receiving 20."
+      "Cruzar la factura",
+      "Match the invoice"
     ],
     ""
   ],
@@ -309,16 +310,16 @@
       "The fruit box"
     ],
     [
-      "¿Qué pidió después de corregirse?",
-      "What did the buyer ask for after changing the order?"
+      "«Dos limones… perdón, mejor tres»",
+      "“Two limes… sorry, make that three”"
     ],
     [
-      "Diseñé seis diálogos para practicar español en un puesto de fruta. Probé las 64 combinaciones de caja en cada diálogo y documenté cuatro errores intencionales de localización.",
-      "I wrote six dialogues to practise Spanish at a fruit stand. I checked all 64 possible boxes in each dialogue and documented four deliberately introduced localisation bugs."
+      "Escribí seis diálogos de mercado y dibujé las frutas. Crucé cada pedido con 64 cajas posibles y comprobé qué cantidad queda después de una corrección.",
+      "I wrote six market conversations and drew the fruit. Each order has one matching basket out of 64, including the one where the customer changes their mind."
     ],
     [
-      "En el cuarto pedido, decide si dos y tres se suman.",
-      "In the fourth order, decide whether to add two and three."
+      "Armar la caja",
+      "Fill the basket"
     ],
     "?lang=en"
   ],
@@ -329,19 +330,19 @@
     "Python · SQLite · HTTP",
     [
       "Avisos con permiso",
-      "Permissioned notices"
+      "Message permissions"
     ],
     [
-      "Un aviso aprobado todavía se puede cancelar.",
-      "An approved notice can still be cancelled."
+      "Un permiso puede cambiar después de aprobar",
+      "Permission can change after approval"
     ],
     [
-      "Envié 305 peticiones de eventos a una API local. Detectó 25 repeticiones y respetó 10 bajas posteriores a la aprobación. Cero mensajes externos.",
-      "I sent 305 event requests to a local API. It caught 25 replays and honored 10 withdrawals after approval. Zero external messages."
+      "De 305 solicitudes, la cola local reconoció 25 repeticiones y canceló diez avisos tras el retiro del permiso. El historial conserva cada estado.",
+      "My local queue recognized 25 repeats in 305 requests and canceled ten notices after permission was withdrawn. Each status change remains in the log."
     ],
     [
-      "Busca un aviso cancelado y reconstruye su historial.",
-      "Trace a cancelled notice through its event history."
+      "Consultar avisos",
+      "Inspect the queue"
     ],
     ""
   ],
@@ -351,20 +352,20 @@
     "software ai data",
     "TypeScript · Node.js",
     [
-      "Pruebas de extracción",
-      "Extraction tests"
+      "Lectura de pedidos",
+      "Order extraction"
     ],
     [
-      "¿Dónde aparece el dato que sugirió la IA?",
-      "Where did the AI find that value?"
+      "El pedido cambió de dieciséis cajas a catorce",
+      "Sixteen boxes became fourteen"
     ],
     [
-      "En 72 notas de pedido evalué 216 campos, incluidas 79 ausencias. También introduje 216 afirmaciones falsas de una en una para probar el verificador. Una cita requiere comprobar su significado.",
-      "I evaluated 216 fields in 72 order notes, including 79 missing values. I also injected 216 false claims one at a time to test the checker. A quote still needs a meaning check."
+      "Revisé 216 campos en 72 notas de pedido. En 79 correspondía dejar el dato vacío. Guardé la frase original para distinguir la primera cantidad de la corrección final.",
+      "I reviewed 216 fields across 72 order notes. In 79 fields the right answer was to leave the value blank. I kept the source wording to distinguish the first quantity from the final correction."
     ],
     [
-      "Compara una lectura literal con una corrección del pedido.",
-      "Compare the first match with an order correction."
+      "Leer la nota",
+      "Open the note"
     ],
     "english"
   ],
@@ -378,16 +379,16 @@
       "Workshop orders"
     ],
     [
-      "Una corrección exige revisar la versión.",
-      "An edit calls for another review."
+      "Dos jugadores con el mismo dorsal",
+      "Two players, one jersey number"
     ],
     [
-      "Una orden de 18 uniformes esconde dorsales repetidos. En la prueba con dos ediciones concurrentes, una se guardó y la segunda recibió un conflicto de versión. También incluí mínimos para empaques.",
-      "An order for 18 jerseys hides duplicate numbers. When I tested two concurrent edits, one was saved and the other returned a version conflict. I also added packaging minimums."
+      "En una orden de 18 uniformes, una talla quedó en blanco y dos prendas compartían el dorsal 04. La ficha de corte se desbloquea al corregir la talla y resolver el número repetido.",
+      "An 18-piece order had a missing size and two jerseys with number 04. I checked six approval timelines. Only a revision check at write time handled all six correctly."
     ],
     [
-      "Cambia una talla después de la aprobación.",
-      "Try the English lab on order approval rules."
+      "Revisar la orden",
+      "Review approvals"
     ],
     "lab/"
   ],
@@ -401,18 +402,18 @@
       "Sizing guide"
     ],
     [
-      "¿Qué talla corresponde justo en el límite?",
-      "Which size fits right on the boundary?"
+      "La misma medida en centímetros y pulgadas",
+      "One fit in inches and centimetres"
     ],
     [
-      "Probé 19,683 combinaciones de medidas y 1,651 conversiones. En un segundo ejercicio ficticio, la versión con más finalizaciones cambia al igualar la mezcla de visitas de celular y escritorio.",
-      "I checked 19,683 sizing combinations and 1,651 conversions. In a second simulated exercise, the leading version changes when I compare the same mix of desktop and phone visits."
+      "Crucé 19,683 combinaciones de medidas y 1,651 conversiones entre centímetros y pulgadas. Si la cintura pide una talla y la cadera otra, la guía deja ver las dos.",
+      "I checked 19,683 measurement combinations and 1,651 unit conversions. When the waist and hip measurements point to different sizes, the guide shows the difference."
     ],
     [
-      "Alterna las unidades y conserva la medida.",
-      "Switch units while keeping the measurement."
+      "Consultar una talla",
+      "Find a size"
     ],
-    ""
+    "?lang=en"
   ],
   [
     "fisica-en-ruta",
@@ -421,21 +422,22 @@
     "Python · p5.js · SVG",
     [
       "Física en ruta",
-      "Motion lab"
+      "Motion and light"
     ],
     [
-      "Una predicción falla cuando el carrito regresa.",
-      "A forecast fails when the cart turns back."
+      "La misma línea cambia de destino",
+      "One line, three transformations"
     ],
     [
-      "Diseñé actividades de física y programación. Una compara las predicciones de un modelo con el regreso del carrito. Otra verifica en p5.js dónde termina el giro de una lámpara en 11,934 configuraciones.",
-      "I made activities about motion and programming. One compares a model’s predictions to a returning cart. Another checks the position of a lamp in 11,934 configurations against a real p5.js canvas."
+      "Diseñé una lámpara para enseñar coordenadas. Al girarla 90° y duplicar su alcance, el foco llega a (240, 200). Recorrí las 11,934 combinaciones del panel.",
+      "I made a lamp to teach coordinates. A quarter turn and twice the reach put its light at (240, 200). The four controls cover 11,934 settings."
     ],
     [
-      "Quita la pausa y compara la rapidez media.",
-      "Fit the first nine points, then test the return journey."
+      "Mover la luz",
+      "Move the light"
     ],
-    "lab/"
+    "turn/",
+    "turn/?lang=es"
   ],
   [
     "otra-pregunta",
@@ -447,16 +449,16 @@
       "One more question"
     ],
     [
-      "Cuatro fórmulas pueden dar siete.",
-      "Four formulas can give you seven."
+      "Dos maneras de resolver el empate",
+      "Two ways to break a tie"
     ],
     [
-      "Preparé doce ejercicios para comparar cómo se cuenta un mosaico. Dos formas de elegir la segunda pregunta dejaron una sola fórmula en 422 de 438 casos simulados que admitían otra prueba.",
-      "I wrote twelve tutor exercises about counting tiles. Two ways to pick a follow-up question left just one formula in 422 of the 438 simulated cases where another question could separate at least two rules."
+      "Una regla sencilla empató con mi método adaptativo. En ambos casos, la siguiente figura dejó una sola fórmula posible en 422 de 438 problemas de mosaicos.",
+      "Adding one strip tied my adaptive rule. Both methods narrowed the answer to one formula in 422 of the 438 tile problems."
     ],
     [
-      "Con dos franjas, prueba 14 y luego 10.",
-      "Try 14 for two strips, then try 10."
+      "Comparar mosaicos",
+      "Compare tile patterns"
     ],
     "?lang=en"
   ]
